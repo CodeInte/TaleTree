@@ -201,5 +201,1397 @@
       ],
       "moral": "När vi delar med oss kan lite bli mycket."
     }
+  },
+  {
+    "id": "elephants-red-ribbon",
+    "art": 7,
+    "level": 1,
+    "en": {
+      "title": "The Elephant’s Red Ribbon",
+      "value": "Kindness",
+      "paragraphs": [
+        "Ella had one bright red ribbon. She was saving it for the biggest gift at the forest fair.",
+        "On the way there, she found a little mole feeling for his basket. All the baskets on the stall felt alike.",
+        "Ella tied her ribbon around his handle. Then she made a big, lumpy bow he could feel.",
+        "At the fair, Mole found his basket right away. Inside were buns for his friends, still warm from the oven.",
+        "“Were you saving that ribbon for something big?” he asked. Ella took a bun. “Yes,” she said. “I think I was.”"
+      ],
+      "moral": "The best gifts show that you paid attention."
+    },
+    "sv": {
+      "title": "Elefantens röda rosett",
+      "value": "Vänlighet",
+      "paragraphs": [
+        "Ella hade ett knallrött band. Hon sparade det till den största presenten på skogsfesten.",
+        "På väg dit såg hon en mullvad som försökte känna igen sin korg. Alla korgarna på bordet kändes likadana.",
+        "Ella knöt bandet runt handtaget. Hon gjorde en stor rosett som var lätt att känna med tassarna.",
+        "På festen hittade Mullvad sin korg direkt. I den låg bullar till vännerna, varma från ugnen.",
+        "”Sparade du bandet till något stort?” frågade han. Ella tog en bulle. ”Ja, det tror jag”, sa hon."
+      ],
+      "moral": "Den bästa gåvan visar att du har tänkt på vad någon behöver."
+    }
+  },
+  {
+    "id": "lions-first-drumbeat",
+    "art": 8,
+    "level": 1,
+    "en": {
+      "title": "The Lion’s First Drumbeat",
+      "value": "Courage",
+      "paragraphs": [
+        "Leo had practiced his drum song all week. Alone in his den, he could play it from start to finish.",
+        "At the forest concert, he saw three rows of eyes watching him. His paws went still.",
+        "From the front row, his sister tapped one quiet beat on her knee. Leo tapped one back.",
+        "Then he tapped two. A little cub began to sway. Leo looked down at his drum and found the rest of his song.",
+        "Afterward, his sister asked how he had managed all those beats. “I only had to start with one,” he said."
+      ],
+      "moral": "You can start small when something feels scary."
+    },
+    "sv": {
+      "title": "Lejonets första trumslag",
+      "value": "Mod",
+      "paragraphs": [
+        "Leo hade övat på sin trumlåt hela veckan. Ensam i lyan kunde han spela hela låten.",
+        "På skogens konsert såg han tre rader med ögon som tittade på honom. Tassarna ville inte röra sig.",
+        "På första raden slog hans syster ett tyst slag på sitt knä. Leo slog ett slag tillbaka.",
+        "Sedan slog han två. En liten unge började gunga i takt. Leo tittade på trumman och hittade resten av låten.",
+        "Efteråt frågade systern hur han klarade alla slagen. ”Jag behövde bara börja med ett”, sa han."
+      ],
+      "moral": "När något känns läskigt kan du börja med ett litet steg."
+    }
+  },
+  {
+    "id": "rabbits-spare-mitten",
+    "art": 9,
+    "level": 1,
+    "en": {
+      "title": "The Rabbit’s Spare Mitten",
+      "value": "Generosity",
+      "paragraphs": [
+        "Ruby Rabbit wore red mittens to gather pinecones. She could hardly curl her paws around the smallest ones.",
+        "Under a branch, she found Finn Mouse shivering. His tiny shoes had filled with snow.",
+        "Ruby offered a mitten. Finn slipped inside it like a sleeping bag, with his nose poking out of the thumb.",
+        "Ruby pulled her bare paw into her scarf. Finn called out where he could see pinecones under the snow.",
+        "They went home with a full basket. Finn told everyone he had helped from the warmest mitten in the woods."
+      ],
+      "moral": "You don't need much to share something useful."
+    },
+    "sv": {
+      "title": "Kaninens extra vante",
+      "value": "Generositet",
+      "paragraphs": [
+        "Kaninen Ruby hade röda vantar när hon samlade kottar. Det var svårt att plocka upp de minsta med vantarna på.",
+        "Under en gren satt musen Finn och huttrade. Hans små skor var fulla av snö.",
+        "Ruby räckte honom en vante. Finn kröp in som i en sovsäck. Bara nosen stack ut ur tummen.",
+        "Ruby stoppade sin bara tass i halsduken. Finn ropade när han såg en kotte i snön.",
+        "De gick hem med en full korg. Finn berättade att han hade hjälpt till från skogens varmaste vante."
+      ],
+      "moral": "Du behöver inte ha mycket för att dela med dig."
+    }
+  },
+  {
+    "id": "a-leaf-for-two",
+    "art": 10,
+    "level": 2,
+    "en": {
+      "title": "A Leaf for Two",
+      "value": "Welcoming others",
+      "paragraphs": [
+        "When rain hit the path, Hazel Hedgehog held a leaf over her head. It sounded like someone tapping a tiny drum.",
+        "A beetle hurried past, trying to squeeze under a stone. The stone had no dry side.",
+        "“Come under here,” Hazel called. At first the beetle only got his head in. Hazel shifted the stem to her other paw.",
+        "Now the leaf hung over both of them. The beetle showed Hazel how to tilt it so drops ran away from their feet.",
+        "By the time the sun came out, a little worm had joined them too. “Good thing we moved over,” said Hazel."
+      ],
+      "moral": "Making room can be as simple as moving a little closer."
+    },
+    "sv": {
+      "title": "Ett löv för två",
+      "value": "Att välkomna andra",
+      "paragraphs": [
+        "När regnet föll höll igelkotten Hazel ett löv över huvudet. Dropparna lät som slag på en liten trumma.",
+        "En skalbagge försökte krypa in under en sten. Där fanns ingen torr plats.",
+        "”Kom hit!” ropade Hazel. Först fick skalbaggen bara in huvudet. Hazel bytte tass och flyttade lövet.",
+        "Nu rymdes båda. Skalbaggen visade hur Hazel kunde luta lövet så att dropparna inte rann ner på deras fötter.",
+        "När solen kom fram hade en mask också krupit in. ”Tur att vi gjorde plats”, sa Hazel."
+      ],
+      "moral": "Ibland räcker det att flytta lite på sig för att ge plats åt någon annan."
+    }
+  },
+  {
+    "id": "foxs-wobbly-bridge",
+    "art": 11,
+    "level": 1,
+    "en": {
+      "title": "The Fox’s Wobbly Bridge",
+      "value": "Teamwork",
+      "paragraphs": [
+        "Fia Fox laid two long sticks across a narrow ditch. “My bridge is ready,” she announced.",
+        "A stick rolled when she touched it. Fia pulled her paw back. The ditch was small, but the mud at the bottom was deep.",
+        "Heron brought flat twigs for the top. Mouse brought strong grass to tie them down. Fia held the sticks in place.",
+        "They pressed a heavy stone onto the bridge first. Not a single twig moved. Then they crossed, one at a time.",
+        "At the picnic, Fia set out three plates. “One for each bridge builder,” she said."
+      ],
+      "moral": "Different skills can solve one problem together."
+    },
+    "sv": {
+      "title": "Rävens vingliga bro",
+      "value": "Samarbete",
+      "paragraphs": [
+        "Räven Fia lade två långa pinnar över ett smalt dike. ”Nu är min bro klar!” sa hon.",
+        "En pinne rullade när hon rörde vid den. Fia drog tillbaka tassen. Leran längst ner i diket var djup.",
+        "Hägern kom med platta kvistar. Musen tog med starka grässtrån att knyta fast dem med. Fia höll pinnarna stadigt.",
+        "De provade bron med en tung sten. Inte en kvist rörde sig. Sedan gick de över, en i taget.",
+        "På picknicken ställde Fia fram tre tallrikar. ”En till varje brobyggare”, sa hon."
+      ],
+      "moral": "När vi kan olika saker kan vi lösa problem tillsammans."
+    }
+  },
+  {
+    "id": "shell-that-went-home",
+    "art": 12,
+    "level": 1,
+    "en": {
+      "title": "The Shell That Went Home",
+      "value": "Respect",
+      "paragraphs": [
+        "Timo Turtle found a pale shell beside the sea. It was just the right size to sit on his shelf.",
+        "As he lifted it, two little eyes peeked out. A hermit crab was already home.",
+        "“Sorry,” said Timo, putting the shell back on the wet sand. He sat quietly until the crab came out again.",
+        "Soon the crab went walking. Timo watched the funny tracks it left, like tiny dots beside a wavy line.",
+        "He drew those tracks on a piece of driftwood. Back home, the drawing looked even better on his shelf than the shell would have."
+      ],
+      "moral": "Look closely before you take something you find."
+    },
+    "sv": {
+      "title": "Snäckskalet som fick stanna",
+      "value": "Respekt",
+      "paragraphs": [
+        "Sköldpaddan Timo hittade ett ljust snäckskal vid havet. Det skulle passa perfekt på hans hylla.",
+        "När han lyfte det tittade två små ögon fram. Där bodde redan en eremitkräfta.",
+        "”Förlåt”, sa Timo och lade ner skalet på den våta sanden. Han väntade tyst tills kräftan kom fram.",
+        "Snart började den gå. Timo såg de lustiga spåren, som prickar bredvid en slingrande linje.",
+        "Han ritade av spåren på en träbit. Hemma på hyllan blev bilden ännu finare än snäckskalet hade blivit."
+      ],
+      "moral": "Titta noga innan du tar med dig något du hittar."
+    }
+  },
+  {
+    "id": "ducks-puddle-parade",
+    "art": 13,
+    "level": 1,
+    "en": {
+      "title": "The Duck’s Puddle Parade",
+      "value": "Inclusion",
+      "paragraphs": [
+        "Della Duck marched through every puddle in the garden. “Follow me!” she quacked.",
+        "Wren tried, but water soaked her feet. She hopped onto a stone and watched the parade go on without her.",
+        "Della turned around. Together they made a route with a splash lane and a dry lane.",
+        "Wren hopped along the stones while Della paddled beside them. Whenever their lanes met, they called out the same silly quack.",
+        "By the vegetable patch, three more friends had joined. Some had wet feet and some had dry feet. Everyone knew the quack."
+      ],
+      "moral": "Change the game so more friends can join."
+    },
+    "sv": {
+      "title": "Ankans vattenpölsparad",
+      "value": "Alla får vara med",
+      "paragraphs": [
+        "Ankan Della marscherade genom varenda vattenpöl i trädgården. ”Följ mig!” kvackade hon.",
+        "En liten fågel försökte, men fötterna blev genomblöta. Hon hoppade upp på en sten och såg paraden fortsätta utan henne.",
+        "Della vände om. Tillsammans gjorde de två vägar: en genom pölarna och en där fötterna höll sig torra.",
+        "Fågeln hoppade på stenarna medan Della plaskade bredvid. Varje gång vägarna möttes ropade de samma tokiga kvack.",
+        "Vid grönsakslandet var tre vänner till med. Några hade våta fötter och andra torra. Alla kunde kvacket."
+      ],
+      "moral": "Ändra leken så att fler kan vara med."
+    }
+  },
+  {
+    "id": "nest-with-a-loose-twig",
+    "art": 14,
+    "level": 1,
+    "en": {
+      "title": "The Nest with a Loose Twig",
+      "value": "Learning from mistakes",
+      "paragraphs": [
+        "Bibi Bird tucked one last twig into her new nest. As soon as she sat down, the twig slid out.",
+        "She pushed it in harder. It slid out again and landed right next to her mother.",
+        "Her mother picked up a loose thread from an old basket. She showed Bibi how it went over one strand and under the next.",
+        "Bibi wove the twig over and under. She gave it a tug. This time the whole nest moved with it.",
+        "She kept the short twig that had fallen first. It was the perfect perch for a visiting ladybug."
+      ],
+      "moral": "A mistake can show you what to try next."
+    },
+    "sv": {
+      "title": "Boet med den lösa kvisten",
+      "value": "Att lära av sina misstag",
+      "paragraphs": [
+        "Fågeln Bibi stack in en sista kvist i boet. Så fort hon satte sig gled den ut.",
+        "Hon tryckte in den hårdare. Den gled ut igen och hamnade bredvid hennes mamma.",
+        "Mamma tog upp en lös tråd från en gammal korg. Hon visade hur tråden gick över en remsa och under nästa.",
+        "Bibi flätade in kvisten över och under. Hon drog i den. Nu följde hela boet med!",
+        "Hon sparade den korta kvisten som föll ut först. Den blev en fin sittplats för en nyckelpiga på besök."
+      ],
+      "moral": "Ett misstag kan visa dig vad du kan prova nästa gång."
+    }
+  },
+  {
+    "id": "beavers-stepping-stones",
+    "art": 15,
+    "level": 2,
+    "en": {
+      "title": "The Beaver’s Stepping Stones",
+      "value": "Planning",
+      "paragraphs": [
+        "Bram Beaver chose a big flat stone for the first step across a shallow stream. He set it close to the bank.",
+        "His friend Mouse could reach that stone, but the next landing was too far away. Bram had only one more stone.",
+        "Bram laid out the route on the bank first. A short stick showed him how far Mouse could comfortably step.",
+        "With both stones spaced evenly, Mouse crossed without a single big leap. Bram followed on the same little steps.",
+        "“That felt easy,” said Mouse. Bram smiled. It had not felt easy to plan, but that was the point."
+      ],
+      "moral": "Check the whole route before taking the first step."
+    },
+    "sv": {
+      "title": "Bäverns stenar i bäcken",
+      "value": "Planering",
+      "paragraphs": [
+        "Bävern Bram lade en stor, platt sten nära kanten i en grund bäck.",
+        "Musen nådde den första stenen, men nästa steg blev för långt. Bram hade bara en sten till.",
+        "Bram lade ut vägen på stranden först. Med en pinne mätte han hur långt Musen kunde kliva utan att hoppa.",
+        "När stenarna låg med jämna mellanrum kunde Musen gå över med små steg. Bram följde efter.",
+        "”Det var ju lätt”, sa Musen. Bram log. Det hade inte varit lätt att planera, men nu var det lätt att gå."
+      ],
+      "moral": "Titta på hela vägen innan du tar första steget."
+    }
+  },
+  {
+    "id": "owls-paper-lantern",
+    "art": 16,
+    "level": 1,
+    "en": {
+      "title": "The Owl’s Paper Lantern",
+      "value": "Consideration",
+      "paragraphs": [
+        "Oona Owl brought a battery lantern to the winter picnic. It made the snow sparkle as brightly as noon.",
+        "Bat pulled his wings over his eyes. “I can get around in the dark,” he said. “Could you turn it down?”",
+        "Oona turned the lantern to its lowest setting. Now it shone just far enough to light the picnic blanket.",
+        "Bat helped carry cups along the dark path. Oona stayed by the blanket so the others could see their snacks.",
+        "After the picnic they turned the lamp off altogether. Even Oona had to admit the stars were worth seeing."
+      ],
+      "moral": "The kindest help fits what someone needs."
+    },
+    "sv": {
+      "title": "Ugglans papperslykta",
+      "value": "Hänsyn",
+      "paragraphs": [
+        "Ugglan Oona tog med en batterilykta till vinterpicknicken. Snön lyste som mitt på dagen.",
+        "Fladdermusen höll vingarna för ögonen. ”Jag hittar bra i mörkret”, sa han. ”Kan du sänka ljuset?”",
+        "Oona ställde lyktan på svagaste ljuset. Nu lyste den precis så långt att alla såg filten.",
+        "Fladdermusen bar muggar längs den mörka stigen. Oona stannade vid filten så att de andra kunde se sitt fika.",
+        "Efter picknicken släckte de lyktan. Till och med Oona tyckte att stjärnorna var värda att titta på."
+      ],
+      "moral": "Bra hjälp passar den som behöver den."
+    }
+  },
+  {
+    "id": "squirrels-forgotten-acorn",
+    "art": 17,
+    "level": 1,
+    "en": {
+      "title": "The Squirrel’s Forgotten Acorn",
+      "value": "Curiosity",
+      "paragraphs": [
+        "Sam Squirrel found a green sprout where he thought he had buried an acorn. He was sure someone had moved his snack.",
+        "Grandpa pointed to the tree above them. “What do you think this oak looked like when it was small?”",
+        "Sam looked at the sprout. Its little leaves had the same wavy edges as the big leaves overhead.",
+        "He put a circle of stones around it so nobody would tread on it. Every week he came back to look.",
+        "By summer it had six leaves. “Not much shade yet,” said Sam. He sat beside it anyway."
+      ],
+      "moral": "A good question can turn a surprise into a discovery."
+    },
+    "sv": {
+      "title": "Ekorrens glömda ekollon",
+      "value": "Nyfikenhet",
+      "paragraphs": [
+        "Ekorren Sam hittade ett grönt skott där han trodde att han hade grävt ner ett ekollon. Någon måste ha flyttat hans mellanmål!",
+        "Morfar pekade upp mot trädet. ”Hur tror du att eken såg ut när den var liten?”",
+        "Skottets små blad hade likadana vågiga kanter som de stora bladen ovanför.",
+        "Sam lade stenar runt skottet så att ingen skulle trampa på det. Varje vecka kom han tillbaka för att titta.",
+        "På sommaren hade skottet sex blad. ”Inte mycket skugga än”, sa Sam. Han satte sig där ändå."
+      ],
+      "moral": "En bra fråga kan förvandla en överraskning till en upptäckt."
+    }
+  },
+  {
+    "id": "pandas-purple-spill",
+    "art": 18,
+    "level": 2,
+    "en": {
+      "title": "The Panda’s Purple Spill",
+      "value": "Honesty",
+      "paragraphs": [
+        "Pip Panda knocked over a cup of purple paint. It ran across the table toward a stack of clean paper.",
+        "For a moment he wanted to hide the cup. Then he called to his teacher, “I spilled it! Can you move the paper?”",
+        "She lifted the paper just in time. Pip wiped the table and washed the brush that had fallen on the floor.",
+        "A little paint had reached the corner of one sheet. Pip asked if he could keep it.",
+        "He drew petals around the blot. At the end of class, he had a very purple flower and a clean table."
+      ],
+      "moral": "When you tell the truth, others can help you fix things."
+    },
+    "sv": {
+      "title": "Pandans lila färgfläck",
+      "value": "Ärlighet",
+      "paragraphs": [
+        "Pandan Pip välte en mugg med lila färg. Färgen rann över bordet mot en hög med rena papper.",
+        "Först ville han gömma muggen. Sedan ropade han på läraren: ”Jag spillde! Kan du flytta pappren?”",
+        "Hon lyfte högen i sista stund. Pip torkade av bordet och sköljde penseln som hade hamnat på golvet.",
+        "Lite färg nådde hörnet på ett papper. Pip frågade om han fick behålla det.",
+        "Han ritade kronblad runt fläcken. När lektionen var slut hade han en väldigt lila blomma och ett rent bord."
+      ],
+      "moral": "När du säger som det är kan andra hjälpa dig att ställa det till rätta."
+    }
+  },
+  {
+    "id": "octopus-with-two-shells",
+    "art": 19,
+    "level": 1,
+    "en": {
+      "title": "The Octopus with Two Shells",
+      "value": "Fairness",
+      "paragraphs": [
+        "Ollie Octopus found two empty shells. He wanted one for himself and one for his friend Etta.",
+        "The yellow shell was big. The pink one was small. Ollie thought being fair meant giving Etta the bigger one.",
+        "But Etta asked for the little shell. She needed a tiny scoop for the sand in her pebble garden.",
+        "Ollie wanted a big shell to hold his smooth stones. He tried three stones in the yellow one. They fit side by side.",
+        "At the end of the day, Etta carried home her scoop, and Ollie carried home his bowl. Neither wanted to swap."
+      ],
+      "moral": "Ask what matters to each person before you divide things up."
+    },
+    "sv": {
+      "title": "Bläckfiskens två snäckskal",
+      "value": "Rättvisa",
+      "paragraphs": [
+        "Bläckfisken Ollie hittade två tomma snäckskal. Han ville ha ett själv och ge det andra till sin vän Etta.",
+        "Det gula var stort och det rosa litet. Ollie tyckte att det var rättvist att ge Etta det större.",
+        "Men Etta bad om det lilla. Hon behövde en liten skopa till sanden i sin stenträdgård.",
+        "Ollie ville ha något att lägga sina släta stenar i. I det gula skalet fick tre stenar plats bredvid varandra.",
+        "På kvällen tog Etta hem sin skopa och Ollie sin skål. Ingen ville byta."
+      ],
+      "moral": "Fråga vad var och en behöver innan ni delar upp något."
+    }
+  },
+  {
+    "id": "crabs-yellow-ribbon",
+    "art": 20,
+    "level": 1,
+    "en": {
+      "title": "The Crab’s Yellow Ribbon",
+      "value": "Asking for help",
+      "paragraphs": [
+        "Clio Crab wanted to tie a ribbon to the beach picnic sign. But whenever she let go of one end, the wind grabbed it.",
+        "She tried holding both ends in one claw. The ribbon twisted around her wrist instead of the post.",
+        "A gull landed nearby. “Could you hold this end for a minute?” Clio asked.",
+        "The gull held it lightly in his beak. Clio looped the other end around the post and pulled the knot snug.",
+        "From the far end of the beach, they could see the ribbon flutter. Even the gull's grandmother found the picnic."
+      ],
+      "moral": "Asking for a hand gives others a chance to help."
+    },
+    "sv": {
+      "title": "Krabbans gula band",
+      "value": "Att be om hjälp",
+      "paragraphs": [
+        "Krabban Clio ville knyta ett band på skylten till strandpicknicken. Så fort hon släppte ena änden tog vinden tag i den.",
+        "Hon försökte hålla båda ändarna i samma klo. Bandet snodde sig om klon i stället för om stolpen.",
+        "En mås landade bredvid henne. ”Kan du hålla den här änden en stund?” frågade Clio.",
+        "Måsen höll försiktigt i bandet med näbben. Clio drog andra änden runt stolpen och knöt en stadig knut.",
+        "Bandet syntes från andra sidan stranden. Till och med måsens mormor hittade till picknicken."
+      ],
+      "moral": "När du ber om hjälp får andra chansen att hjälpa till."
+    }
+  },
+  {
+    "id": "seals-new-ball-game",
+    "art": 21,
+    "level": 2,
+    "en": {
+      "title": "The Seal’s New Ball Game",
+      "value": "Taking turns",
+      "paragraphs": [
+        "Nell Seal could bounce a ball on her nose longer than anyone on the rocks. She did it until the others stopped clapping.",
+        "“What shall we do now?” she asked. “Play,” said her friend Gus. “We haven't touched the ball yet.”",
+        "Nell rolled it to Gus. He nudged it gently to Flo, who sent it back with a neat flick of her flipper.",
+        "They made up a rule: each seal could do one trick before passing. Gus made his trick a silly noise.",
+        "When the ball got back to Nell, she did one bounce and passed it on. She couldn't wait to see what Gus would do next."
+      ],
+      "moral": "A game is more fun when everyone gets a turn to play."
+    },
+    "sv": {
+      "title": "Sälens nya bollspel",
+      "value": "Att turas om",
+      "paragraphs": [
+        "Sälen Nell kunde studsa en boll på nosen längre än någon annan på klipporna. Hon fortsatte tills de andra slutade klappa.",
+        "”Vad ska vi göra nu?” frågade hon. ”Leka”, sa Gus. ”Vi har inte ens fått röra bollen.”",
+        "Nell rullade bollen till Gus. Han puffade den till Flo, som skickade tillbaka den med en snärt med fenan.",
+        "De hittade på en regel: alla fick göra ett trick innan de passade. Gus gjorde ett tokigt ljud.",
+        "När bollen kom tillbaka studsade Nell den en gång och passade vidare. Hon ville veta vad Gus skulle hitta på härnäst."
+      ],
+      "moral": "Leken blir roligare när alla får en tur."
+    }
+  },
+  {
+    "id": "whale-who-listened",
+    "art": 22,
+    "level": 2,
+    "en": {
+      "title": "The Whale Who Listened",
+      "value": "Listening",
+      "paragraphs": [
+        "Willa Whale liked to tell long stories. When a little fish swam up to speak, she sang right over his first words.",
+        "The fish tried again. Willa stopped halfway through a note. The sea felt strangely quiet without her song.",
+        "“I know where the water glows at night,” said the fish. He told her how to find it, one turn at a time.",
+        "That evening Willa followed his directions. Each swish of her tail left a trail of tiny blue lights.",
+        "She had a story to tell the next day, but she asked the little fish to tell his part first."
+      ],
+      "moral": "Give someone time to finish what they want to say."
+    },
+    "sv": {
+      "title": "Valen som lyssnade",
+      "value": "Att lyssna",
+      "paragraphs": [
+        "Valen Willa tyckte om långa berättelser. När en liten fisk simmade fram för att säga något överröstade hon honom med sin sång.",
+        "Fisken försökte igen. Willa tystnade mitt i en ton. Havet kändes ovanligt tyst.",
+        "”Jag vet var vattnet lyser på natten”, sa fisken. Han förklarade vägen, en sväng i taget.",
+        "På kvällen följde Willa hans väg. Varje slag med stjärten lämnade ett spår av små blå ljus.",
+        "Nästa dag hade hon en historia att berätta. Men först bad hon fisken berätta sin del."
+      ],
+      "moral": "Ge andra tid att säga det de vill säga."
+    }
+  },
+  {
+    "id": "penguins-blue-sled",
+    "art": 23,
+    "level": 2,
+    "en": {
+      "title": "The Penguin’s Blue Sled",
+      "value": "Adaptability",
+      "paragraphs": [
+        "Pia Penguin took her blue sled up a little hill. Then the sun warmed the snow, and the sled barely moved.",
+        "Pia pushed harder. It went one foot and stopped. She sat down beside it, tired and cross.",
+        "Her brother brought two bags of picnic blankets. He asked if the sled could carry them to the bench.",
+        "They pulled the loaded sled along the firm path together. It slid much better there than on the soft hill.",
+        "At the bench, Pia shook the snow off the blankets. “That was more useful than a race,” she said, and sat down for lunch."
+      ],
+      "moral": "When a plan stops working, try changing the plan."
+    },
+    "sv": {
+      "title": "Pingvinens blå kälke",
+      "value": "Att tänka om",
+      "paragraphs": [
+        "Pingvinen Pia drog sin blå kälke uppför en liten backe. Sedan värmde solen snön, och kälken gled knappt alls.",
+        "Pia knuffade hårdare. Kälken gled en liten bit och stannade. Pia satte sig bredvid den, trött och sur.",
+        "Hennes bror kom med två påsar med picknickfiltar. Kunde kälken frakta dem till bänken?",
+        "De drog den lastade kälken längs den hårda stigen. Där gled den mycket bättre än i den mjuka backen.",
+        "Vid bänken skakade Pia av snön från filtarna. ”Det här var bättre än ett lopp”, sa hon och satte sig för att äta."
+      ],
+      "moral": "När en plan inte fungerar kan du prova en ny."
+    }
+  },
+  {
+    "id": "puffins-two-feathers",
+    "art": 24,
+    "level": 1,
+    "en": {
+      "title": "The Puffin’s Two Feathers",
+      "value": "Perspective",
+      "paragraphs": [
+        "Puck Puffin found a white feather and a gray one. He put them together and called them Cloud and Rain.",
+        "His grandmother called them Sail and Shore. The white one reminded her of a sailboat she had seen as a chick.",
+        "Puck asked her about the boat. She told him how it had waited near the cliffs until the fog lifted.",
+        "Then Puck told her why the gray feather looked like rain to him. Together they watched a cloud drift over the water.",
+        "Puck put the feathers by their window. He never picked just one name for them again."
+      ],
+      "moral": "The same thing can remind different people of different stories."
+    },
+    "sv": {
+      "title": "Lunnefågelns två fjädrar",
+      "value": "Olika sätt att se",
+      "paragraphs": [
+        "Lunnefågeln Puck hittade en vit och en grå fjäder. Han lade dem bredvid varandra och kallade dem Moln och Regn.",
+        "Mormor kallade dem Segel och Strand. Den vita fick henne att tänka på en segelbåt som hon hade sett som unge.",
+        "Puck frågade om båten. Mormor berättade hur den väntade vid klipporna tills dimman lättade.",
+        "Sedan förklarade Puck varför den grå fjädern såg ut som regn. Tillsammans såg de ett moln glida över havet.",
+        "Puck lade fjädrarna vid fönstret. Efter den dagen fick varje fjäder ha båda sina namn."
+      ],
+      "moral": "Samma sak kan påminna olika personer om olika berättelser."
+    }
+  },
+  {
+    "id": "moose-and-the-blue-hat",
+    "art": 25,
+    "level": 1,
+    "en": {
+      "title": "The Moose and the Blue Hat",
+      "value": "Resourcefulness",
+      "paragraphs": [
+        "Milo Moose tried on his old blue hat. It sat high on his antlers, far above his chilly ears.",
+        "His aunt asked if he wanted a new hat. Milo rubbed the soft wool. “I'd rather keep this one,” he said.",
+        "She helped him mark two spots, then made two neat openings with soft stitched edges.",
+        "Milo slipped his antlers through. The hat sat low and snug at last. Nothing scratched or pulled.",
+        "When he grew a little more, they moved the stitches again. Milo decided that a hat could grow with you, if you knew a good stitch."
+      ],
+      "moral": "A small change can make something useful again."
+    },
+    "sv": {
+      "title": "Älgen och den blå mössan",
+      "value": "Påhittighet",
+      "paragraphs": [
+        "Älgen Milo provade sin gamla blå mössa. Den satt högt på hornen, långt ovanför hans kalla öron.",
+        "Hans moster undrade om han ville ha en ny. Milo kände på ullen. ”Jag vill hellre behålla den här”, sa han.",
+        "Hon hjälpte honom att märka ut två ställen. Sedan gjorde hon två öppningar och sydde runt kanterna.",
+        "Milo stack hornen genom hålen. Nu satt mössan över öronen utan att skava eller strama.",
+        "När han växte lite till flyttade de sömmarna igen. En mössa kunde växa med en, tänkte Milo, om man kunde sy."
+      ],
+      "moral": "En liten ändring kan göra något användbart igen."
+    }
+  },
+  {
+    "id": "fawn-and-the-fallen-apple",
+    "art": 26,
+    "level": 2,
+    "en": {
+      "title": "The Fawn and the Fallen Apple",
+      "value": "Gratitude",
+      "paragraphs": [
+        "Fern Fawn could smell the apples over the fence, but the branches were too high to reach.",
+        "The gardener noticed her waiting. He picked up a ripe apple from the ground and set it on her side of the fence.",
+        "Fern ate half and took the rest to her brother. Then she remembered she had left without a word.",
+        "She went back. “Thank you for the apple,” she said. “My brother liked it too. We had it at our picnic.”",
+        "The gardener put down his rake. “I'm glad it went on a picnic,” he said. “Most of my apples just go into pies.”"
+      ],
+      "moral": "Tell people what their kindness meant to you."
+    },
+    "sv": {
+      "title": "Rådjursungen och äpplet",
+      "value": "Tacksamhet",
+      "paragraphs": [
+        "Rådjursungen Fern kände doften av äpplen på andra sidan staketet, men grenarna satt för högt.",
+        "Trädgårdsmästaren såg henne vänta. Han tog ett moget äpple från marken och lade det på hennes sida.",
+        "Fern åt hälften och tog resten till sin bror. Då kom hon på att hon hade gått utan att säga något.",
+        "Hon gick tillbaka. ”Tack för äpplet”, sa hon. ”Min bror tyckte också om det. Vi åt det på picknicken.”",
+        "Trädgårdsmästaren lade ner krattan. ”Vad roligt att det fick följa med på picknick”, sa han. ”Mina äpplen brukar mest hamna i paj.”"
+      ],
+      "moral": "Berätta vad någon annans vänlighet betydde för dig."
+    }
+  },
+  {
+    "id": "wolf-and-the-firefly",
+    "art": 27,
+    "level": 1,
+    "en": {
+      "title": "The Wolf and the Firefly",
+      "value": "Encouragement",
+      "paragraphs": [
+        "Wes, a young wolf, wanted to howl with his pack. The first sound he made was a squeak.",
+        "He went behind a bush so nobody would hear him try again. A firefly blinked beside his ear.",
+        "“Are you waiting for me to get it right?” he asked. The firefly just settled on a branch near him.",
+        "Wes took a breath and made another squeak. The firefly stayed. On his third try, a long note floated out.",
+        "The pack answered from the hill. Wes ran to join them, stopping just long enough to say good night to the little light."
+      ],
+      "moral": "Quiet company can make a hard moment easier."
+    },
+    "sv": {
+      "title": "Vargen och eldflugan",
+      "value": "Uppmuntran",
+      "paragraphs": [
+        "Vargungen Wes ville yla med sin flock. Det första som kom ur honom var ett pip.",
+        "Han gick bakom en buske så att ingen skulle höra nästa försök. En eldfluga blinkade bredvid hans öra.",
+        "”Väntar du på att jag ska lyckas?” frågade han. Eldflugan satte sig på en gren intill honom.",
+        "Wes tog ett andetag och pep igen. Eldflugan satt kvar. Vid tredje försöket kom det en lång ton.",
+        "Flocken svarade från kullen. Wes sprang dit, men först stannade han och sa god natt till det lilla ljuset."
+      ],
+      "moral": "Ibland hjälper det att någon bara stannar kvar."
+    }
+  },
+  {
+    "id": "lynx-and-the-snow-tracks",
+    "art": 28,
+    "level": 2,
+    "en": {
+      "title": "The Lynx and the Snow Tracks",
+      "value": "Observation",
+      "paragraphs": [
+        "Lina Lynx found tracks beside the empty bird feeder. “Someone took all the seeds,” she said.",
+        "She followed the tracks to a patch of soft snow. Then she noticed her own front paws fit the little prints exactly.",
+        "Lina remembered walking there before the last snowfall. The prints had nothing to tell her about the missing seeds.",
+        "Back at the feeder she found a line of seeds on the ground. The lid had come loose in the wind, and the tray had tipped.",
+        "She fixed the lid with her dad. Next time, she thought, she would look at the feeder before she followed the footprints."
+      ],
+      "moral": "Notice the clues before deciding what happened."
+    },
+    "sv": {
+      "title": "Lodjuret och spåren i snön",
+      "value": "Att lägga märke till detaljer",
+      "paragraphs": [
+        "Lodjuret Lina hittade spår bredvid den tomma fågelmataren. ”Någon har tagit alla frön”, sa hon.",
+        "Hon följde spåren till en fläck med mjuk snö. Där såg hon att hennes framtassar passade precis i avtrycken.",
+        "Lina kom ihåg att hon hade gått där före den senaste snön. Spåren sa ingenting om de försvunna fröna.",
+        "Tillbaka vid mataren hittade hon en rad frön på marken. Vinden hade fått locket att lossna och brickan att tippa.",
+        "Hon satte fast locket med pappa. Nästa gång skulle hon titta på mataren innan hon följde spåren."
+      ],
+      "moral": "Titta på ledtrådarna innan du bestämmer vad som hände."
+    }
+  },
+  {
+    "id": "polar-bears-night-show",
+    "art": 29,
+    "level": 2,
+    "en": {
+      "title": "The Polar Bear’s Night Show",
+      "value": "Wonder",
+      "paragraphs": [
+        "Nori Polar Bear had promised her cousin a sky full of green lights. She even put out two cushions at the best viewing spot.",
+        "The lights didn't come. Her cousin asked what else they could see. Nori spotted a row of stars like the teeth of a comb.",
+        "They took turns making shapes out of the stars. One shape looked like a fish wearing a hat.",
+        "Just as Nori was about to go indoors, a thin green ribbon spread above the hills. Her cousin took her paw.",
+        "The next night they brought the cushions out again. Neither minded when there were only stars."
+      ],
+      "moral": "Leave a little room for things that don't happen on a schedule."
+    },
+    "sv": {
+      "title": "Isbjörnens nattföreställning",
+      "value": "Förundran",
+      "paragraphs": [
+        "Isbjörnen Nori hade lovat sin kusin en himmel full av gröna ljus. Hon lade ut två kuddar där utsikten var bäst.",
+        "Ljuset kom inte. Kusinen undrade vad de annars kunde se. Nori hittade en rad stjärnor som liknade tänderna på en kam.",
+        "De turades om att hitta figurer bland stjärnorna. En såg ut som en fisk med hatt.",
+        "Precis när Nori tänkte gå in bredde ett smalt grönt band ut sig över kullarna. Kusinen tog hennes tass.",
+        "Nästa kväll tog de ut kuddarna igen. Ingen av dem hade något emot att det bara fanns stjärnor."
+      ],
+      "moral": "Gör plats för sådant som händer när du minst anar det."
+    }
+  },
+  {
+    "id": "zebras-patchwork-banner",
+    "art": 30,
+    "level": 1,
+    "en": {
+      "title": "The Zebra’s Patchwork Banner",
+      "value": "Creativity",
+      "paragraphs": [
+        "Zizi Zebra wanted stripes on the picnic banner. Tana wanted dots. Both had brushes, and neither wanted to put hers down.",
+        "They tried painting on separate scraps first. Zizi painted blue stripes. Tana dabbed yellow dots.",
+        "When they lined up the scraps, a yellow dot landed at the end of a blue stripe. It looked like a little lamp.",
+        "They painted a whole row of lamps, then added curves and green leaves. Now it looked like a path to a party.",
+        "At the picnic, a friend asked who had thought of it. Zizi and Tana both pointed at the scraps."
+      ],
+      "moral": "Two different ideas can make something neither person imagined."
+    },
+    "sv": {
+      "title": "Zebrans målade vimpel",
+      "value": "Kreativitet",
+      "paragraphs": [
+        "Zebran Zizi ville ha ränder på festvimpeln. Tana ville ha prickar. Ingen ville lägga ner sin pensel.",
+        "De provmålade på varsin pappersbit. Zizi målade blå ränder. Tana duttade gula prickar.",
+        "När pappren låg bredvid varandra hamnade en gul prick vid slutet av en blå rand. Det liknade en lampa.",
+        "De målade en hel rad lampor och lade till slingor och gröna blad. Det såg ut som en stig till en fest.",
+        "På picknicken frågade en vän vem som hade kommit på det. Både Zizi och Tana pekade på pappersbitarna."
+      ],
+      "moral": "Två idéer kan bli något som ingen av er hade tänkt ut ensam."
+    }
+  },
+  {
+    "id": "giraffes-tiny-flower",
+    "art": 31,
+    "level": 2,
+    "en": {
+      "title": "The Giraffe’s Tiny Flower",
+      "value": "Attention",
+      "paragraphs": [
+        "Gia Giraffe led a walk through tall grass. She pointed out every bird nest she could see above her head.",
+        "A tortoise called up, “Have you seen the flower by your foot?” Gia bent her long neck. A daisy was right beside her hoof.",
+        "The tortoise showed her tiny petals and a beetle asleep under one leaf. Gia took a step back so she wouldn't tread on it.",
+        "At the next tree Gia pointed out a nest. The tortoise pointed out some fallen eggshell pieces below.",
+        "By the end of the walk, Gia knew as much about the ground as the sky. Well, almost."
+      ],
+      "moral": "What matters is not always the thing that is easiest to see."
+    },
+    "sv": {
+      "title": "Giraffens lilla blomma",
+      "value": "Uppmärksamhet",
+      "paragraphs": [
+        "Giraffen Gia ledde en vandring i det höga gräset. Hon pekade ut varje fågelbo hon såg ovanför huvudet.",
+        "En sköldpadda ropade: ”Har du sett blomman vid din fot?” Gia böjde halsen. En tusensköna stod bredvid hoven.",
+        "Sköldpaddan visade de små kronbladen och en skalbagge som sov under ett blad. Gia backade så att hon inte skulle trampa på den.",
+        "Vid nästa träd pekade Gia ut ett bo. Sköldpaddan visade några äggskal på marken nedanför.",
+        "När vandringen var slut visste Gia lika mycket om marken som om himlen. Nåja, nästan."
+      ],
+      "moral": "Det viktiga är inte alltid det som syns bäst."
+    }
+  },
+  {
+    "id": "chameleons-orange-day",
+    "art": 32,
+    "level": 1,
+    "en": {
+      "title": "The Chameleon’s Orange Day",
+      "value": "Being yourself",
+      "paragraphs": [
+        "Cami Chameleon felt like wearing her brightest orange to the leaf party. At the gate, she saw a crowd of green costumes.",
+        "She nearly went home to change. Then she noticed a little guest in a purple scarf standing by the same gate.",
+        "“Want to go in together?” Cami asked. They walked in side by side.",
+        "Inside were yellow ribbons, brown hats, and red paper leaves. The green costumes had only been the first thing Cami saw.",
+        "At the end of the party, Cami tied a red leaf to her tail. She liked the orange and red together."
+      ],
+      "moral": "You can join in without trying to look like everybody else."
+    },
+    "sv": {
+      "title": "Kameleontens orange dag",
+      "value": "Att vara sig själv",
+      "paragraphs": [
+        "Kameleonten Cami ville vara knallorange på lövfesten. Vid grinden såg hon en hel grupp i gröna dräkter.",
+        "Hon höll på att gå hem för att byta färg. Då fick hon syn på en liten gäst i lila halsduk vid grinden.",
+        "”Ska vi gå in tillsammans?” frågade Cami. De gick in sida vid sida.",
+        "Där inne fanns gula band, bruna hattar och röda papperslöv. De gröna dräkterna var bara det första hon såg.",
+        "När festen var slut knöt Cami ett rött löv på svansen. Hon tyckte att rött och orange passade bra ihop."
+      ],
+      "moral": "Du kan vara med utan att se likadan ut som alla andra."
+    }
+  },
+  {
+    "id": "blue-frogs-quiet-song",
+    "art": 33,
+    "level": 1,
+    "en": {
+      "title": "The Blue Frog’s Quiet Song",
+      "value": "Confidence",
+      "paragraphs": [
+        "Finn Frog had the softest croak in the pond. At rehearsal, nobody could hear him over the big frogs.",
+        "He tried to sound like them. After three huge croaks, all he could make was a little puff.",
+        "Reed Wren suggested putting his part between two loud choruses. Finn practiced one quiet croak, then two.",
+        "At the pond concert, the big frogs fell silent right on cue. Finn sang, and the ducks stopped paddling to listen.",
+        "At bedtime, a young duck asked him to sing that little part again. Finn did, just as softly as before."
+      ],
+      "moral": "You do not have to be the loudest to be heard."
+    },
+    "sv": {
+      "title": "Den blå grodans tysta sång",
+      "value": "Självförtroende",
+      "paragraphs": [
+        "Grodan Finn kväkte tystast i hela dammen. När de övade hördes han inte över de stora grodorna.",
+        "Han försökte låta som de. Efter tre väldiga kväk kom det bara en liten pust.",
+        "En fågel i vassen föreslog att Finns del skulle komma mellan två höga omkväden. Finn övade på ett tyst kväk och sedan två.",
+        "På konserten tystnade de stora grodorna precis när de skulle. Finn sjöng och ankorna slutade plaska för att lyssna.",
+        "Vid läggdags bad en ankunge honom att sjunga den lilla biten igen. Finn sjöng lika tyst som förut."
+      ],
+      "moral": "Man behöver inte låta högst för att höras."
+    }
+  },
+  {
+    "id": "pigs-empty-bucket",
+    "art": 34,
+    "level": 2,
+    "en": {
+      "title": "The Pig’s Empty Bucket",
+      "value": "Responsibility",
+      "paragraphs": [
+        "Poppy Pig was meant to water the tomato pots. She remembered only when she saw her bucket, still empty by the gate.",
+        "She could have slipped past, but she told her grandpa. Together they checked the pots. The soil was dry under the top layer.",
+        "Grandpa helped her fill the bucket only halfway so it wasn't too heavy. Poppy carried it in two trips.",
+        "She left the bucket where she put her boots every morning. The next day, her toe bumped it before she went out to play.",
+        "“I remembered,” she told Grandpa at breakfast. He pointed to a shiny red tomato. “Those pots can tell.”"
+      ],
+      "moral": "If you forget a job, say so and make a plan to remember."
+    },
+    "sv": {
+      "title": "Grisens tomma hink",
+      "value": "Ansvar",
+      "paragraphs": [
+        "Grisen Poppy skulle vattna tomaterna. Hon kom på det när hon såg sin tomma hink vid grinden.",
+        "Hon kunde ha smugit förbi, men hon berättade för morfar. De kände på jorden. Den var torr även under ytan.",
+        "Morfar hjälpte henne att fylla hinken till hälften så att den inte blev tung. Poppy gick två gånger.",
+        "Hon ställde hinken där hon brukade sätta på sig stövlarna. Nästa morgon stötte hon till den med tån innan hon gick ut.",
+        "”Jag kom ihåg det”, sa hon vid frukosten. Morfar pekade på en blank, röd tomat. ”Det märks.”"
+      ],
+      "moral": "Om du glömmer en uppgift kan du säga det och göra en plan för att komma ihåg den."
+    }
+  },
+  {
+    "id": "sheeps-tangled-yarn",
+    "art": 35,
+    "level": 2,
+    "en": {
+      "title": "The Sheep’s Tangled Yarn",
+      "value": "Perseverance",
+      "paragraphs": [
+        "Suki Sheep dropped a rainbow ball of yarn. It rolled around a chair and under a table before she caught it.",
+        "She pulled one end hard. A loose loop became a tight knot. “This is going to take all afternoon,” she groaned.",
+        "Her friend Noor showed her how to open the easiest loop first. Suki held it wide while Noor passed the ball through.",
+        "They found the next loose loop, then another. At last Suki wound the last bit neatly around the ball.",
+        "She made Noor a tiny rainbow bracelet. It hadn't taken all afternoon, so they still had time to play."
+      ],
+      "moral": "A big tangle gets easier when you work on one small part."
+    },
+    "sv": {
+      "title": "Fårets trassliga garn",
+      "value": "Uthållighet",
+      "paragraphs": [
+        "Fåret Suki tappade ett regnbågsfärgat garnnystan. Det rullade runt en stol och under ett bord.",
+        "Hon drog hårt i ena änden. Genast blev den lösa öglan en hård knut. ”Det här tar hela eftermiddagen”, suckade hon.",
+        "Vännen Noor visade hur hon kunde börja med den lösaste öglan. Suki höll den öppen medan Noor förde nystanet igenom.",
+        "De hittade nästa lösa ögla och sedan en till. Till sist lindade Suki upp det sista garnet på nystanet.",
+        "Hon gjorde ett regnbågsarmband till Noor. Det hade inte tagit hela eftermiddagen, så de hann leka också."
+      ],
+      "moral": "Ett stort trassel blir lättare att reda ut om du börjar med en liten del."
+    }
+  },
+  {
+    "id": "goat-and-the-bell",
+    "art": 36,
+    "level": 2,
+    "en": {
+      "title": "The Goat and the Bell",
+      "value": "Self-control",
+      "paragraphs": [
+        "Gus Goat found a bell behind the barn. Ring! He loved the sound so much that he rang it again and again.",
+        "A chick jumped awake. The goat next door dropped her lunch in surprise. Gus put a hoof on the bell to hush it.",
+        "He asked the farmer when the bell was usually rung. “At the end of the day, so everyone knows supper is ready,” she said.",
+        "Gus waited until she gave him the sign. Then he rang it twice and listened to the footsteps coming up the path.",
+        "“That sounded even better,” he said. The chick agreed. This time it was already awake."
+      ],
+      "moral": "Think about the right time and place before you make a lot of noise."
+    },
+    "sv": {
+      "title": "Geten och klockan",
+      "value": "Självkontroll",
+      "paragraphs": [
+        "Geten Gus hittade en klocka bakom ladan. Ring! Han tyckte så mycket om ljudet att han ringde om och om igen.",
+        "En kyckling ryckte till och vaknade. Geten bredvid tappade sin lunch. Gus satte en klöv på klockan.",
+        "Han frågade bonden när den brukade ringa. ”På kvällen, så att alla vet att middagen är klar”, sa hon.",
+        "Gus väntade tills hon gav tecken. Då ringde han två gånger och hörde steg på stigen.",
+        "”Det lät ännu bättre”, sa han. Kycklingen höll med. Den här gången var hon redan vaken."
+      ],
+      "moral": "Tänk på när och var det passar att låta mycket."
+    }
+  },
+  {
+    "id": "ponys-blue-ribbon",
+    "art": 37,
+    "level": 1,
+    "en": {
+      "title": "The Pony’s Blue Ribbon",
+      "value": "Good sportsmanship",
+      "paragraphs": [
+        "Penny Pony had practiced stepping between the cones for weeks. At the show, her hoof brushed the last one.",
+        "The blue ribbon went to Ash. Penny felt a lump in her throat. She took a minute by the fence.",
+        "Then she walked over. “I liked how you slowed down at the corner,” she told Ash. “That looked hard.”",
+        "Ash asked if they could practice there together. Penny said yes and showed him a different turn she had learned.",
+        "On the way home, Penny still wished she'd won. She also found herself smiling when she thought of Ash with his ribbon."
+      ],
+      "moral": "You can be disappointed and still be happy for someone else."
+    },
+    "sv": {
+      "title": "Ponnyns blå rosett",
+      "value": "Gott kamratskap i tävling",
+      "paragraphs": [
+        "Ponnyn Penny hade övat i veckor på att gå mellan konerna. På tävlingen råkade hon nudda den sista med hoven.",
+        "Den blå rosetten gick till Ash. Penny fick en klump i halsen och tog en paus vid staketet.",
+        "Sedan gick hon fram till honom. ”Jag gillade hur du saktade ner i svängen”, sa hon. ”Det såg svårt ut.”",
+        "Ash frågade om de kunde öva tillsammans där. Penny sa ja och visade honom en annan sväng som hon hade lärt sig.",
+        "På vägen hem önskade Penny fortfarande att hon hade vunnit. Samtidigt log hon när hon tänkte på Ash med rosetten."
+      ],
+      "moral": "Du kan vara besviken och ändå vara glad för någon annans skull."
+    }
+  },
+  {
+    "id": "hens-one-small-step",
+    "art": 38,
+    "level": 1,
+    "en": {
+      "title": "The Hen’s One Small Step",
+      "value": "Independence",
+      "paragraphs": [
+        "Henny's chick wanted to hop off a very low box. He stretched out one foot, then pulled it back.",
+        "Henny offered him her wing. He said he wanted to try without it, but didn't want her to go away.",
+        "So Henny sat on the ground next to the box. The chick crouched, stretched his little wings, and hopped.",
+        "His feet made two soft taps in the straw. He climbed back up and did it once more, just to hear them.",
+        "On the third hop, Henny looked away on purpose. “Did you see?” he cried. “Actually, I heard,” she said."
+      ],
+      "moral": "Trying a little on your own is easier with someone nearby."
+    },
+    "sv": {
+      "title": "Kycklingens lilla hopp",
+      "value": "Självständighet",
+      "paragraphs": [
+        "Hönan Hennys kyckling ville hoppa ner från en låg låda. Han stack ut ena foten och drog snabbt tillbaka den.",
+        "Henny sträckte fram vingen. Han ville prova utan att hålla i den, men han ville inte att hon skulle gå.",
+        "Så Henny satte sig bredvid lådan. Kycklingen hukade sig, sträckte ut vingarna och hoppade.",
+        "Det hördes två mjuka dunsar i halmen. Han klättrade upp och hoppade igen, bara för att höra ljudet en gång till.",
+        "När han hoppade för tredje gången tittade Henny bort med flit. ”Såg du?” ropade han. ”Nej, men jag hörde”, sa hon."
+      ],
+      "moral": "Det kan kännas lättare att prova själv om någon stannar nära."
+    }
+  },
+  {
+    "id": "snail-and-the-strawberry",
+    "art": 39,
+    "level": 2,
+    "en": {
+      "title": "The Snail and the Strawberry",
+      "value": "Savoring the moment",
+      "paragraphs": [
+        "Simi Snail agreed to meet her friends at the big strawberry. They all set off at the same time.",
+        "Soon the others were out of sight. Simi wished she could hurry. Then a warm smell drifted from the strawberry patch.",
+        "She stopped to look at a bead of water on a leaf. When she moved her head, it caught a whole stripe of rainbow.",
+        "At the strawberry, her friends had saved her a bite. Simi told them about the rainbow and led them back to see it.",
+        "This time, the whole group went slowly. They found two more rainbows before they reached the leaf."
+      ],
+      "moral": "Going slowly can give you time to enjoy what is around you."
+    },
+    "sv": {
+      "title": "Snigeln och jordgubben",
+      "value": "Att njuta av stunden",
+      "paragraphs": [
+        "Snigeln Simi skulle möta sina vänner vid den stora jordgubben. Alla gav sig av samtidigt.",
+        "Snart var de andra utom synhåll. Simi önskade att hon kunde skynda sig. Då kände hon den söta doften från jordgubbarna.",
+        "Hon stannade vid en vattendroppe på ett blad. När hon flyttade huvudet såg hon en liten regnbåge i droppen.",
+        "Vännerna hade sparat en bit jordgubbe åt henne. Simi berättade om regnbågen och visade vägen tillbaka.",
+        "Nu tog alla det lugnt. De hittade två regnbågar till innan de kom fram till bladet."
+      ],
+      "moral": "När du tar det lugnt hinner du upptäcka det som finns omkring dig."
+    }
+  },
+  {
+    "id": "ladybugs-leaf-line",
+    "art": 40,
+    "level": 2,
+    "en": {
+      "title": "The Ladybugs’ Leaf Line",
+      "value": "Boundaries",
+      "paragraphs": [
+        "Lulu Ladybug liked to sit right beside Bea on their favorite leaf. Today Bea was making a little trail with dew drops.",
+        "Lulu scooted closer. Her foot rolled a drop right off the leaf. “Could you sit on the other side of this vein?” Bea asked.",
+        "Lulu moved. She could still see the trail, and now there was room to make one of her own.",
+        "When both trails were done, Bea asked if they could connect them. Lulu found a spot where the drops could meet.",
+        "The leaf had just enough space for two small trails and a very shiny crossroads."
+      ],
+      "moral": "Friends can ask for space without asking you to go away."
+    },
+    "sv": {
+      "title": "Nyckelpigornas bladgräns",
+      "value": "Att sätta gränser",
+      "paragraphs": [
+        "Nyckelpigan Lulu brukade sitta tätt intill Bea på deras favoritblad. I dag lade Bea ut en stig av daggdroppar.",
+        "Lulu kröp närmare. Hennes fot knuffade en droppe över kanten. ”Kan du sitta på andra sidan bladets mittlinje?” frågade Bea.",
+        "Lulu flyttade sig. Hon såg fortfarande stigen och hade plats att göra en egen.",
+        "När båda stigarna var klara frågade Bea om de kunde sätta ihop dem. Lulu hittade ett ställe där dropparna kunde mötas.",
+        "Bladet rymde precis två små stigar och en väldigt blank korsning."
+      ],
+      "moral": "Vänner kan be om lite plats utan att vilja vara ensamma."
+    }
+  },
+  {
+    "id": "bees-purple-discovery",
+    "art": 41,
+    "level": 2,
+    "en": {
+      "title": "The Bee’s Purple Discovery",
+      "value": "Sharing knowledge",
+      "paragraphs": [
+        "Bree Bee found purple flowers beyond a low wall. She hurried home and told the other bees about the sweet smell.",
+        "One bee went left of the wall and another went right. Both came back without finding a single purple flower.",
+        "Bree realized she hadn't said how to get there. She showed them the gap by the round stone and the turn past the mint.",
+        "This time they found the flowers. On the way home, a younger bee pointed out an even easier gap.",
+        "The next morning Bree asked the younger bee to show the route. The purple flowers were still waiting for them."
+      ],
+      "moral": "Show others how you found something, not just what you found."
+    },
+    "sv": {
+      "title": "Biets lila upptäckt",
+      "value": "Att dela kunskap",
+      "paragraphs": [
+        "Biet Bree hittade lila blommor bakom en låg mur. Hon skyndade hem och berättade för de andra bina om den söta doften.",
+        "Ett bi flög till vänster om muren och ett annat till höger. Båda kom tillbaka utan att ha hittat någon lila blomma.",
+        "Bree kom på att hon inte hade visat vägen. Hon visade öppningen vid den runda stenen och svängen förbi myntan.",
+        "Nu hittade de blommorna. På vägen hem visade ett yngre bi en öppning som var ännu lättare att ta sig igenom.",
+        "Nästa morgon bad Bree det yngre biet att visa vägen. De lila blommorna väntade fortfarande på dem."
+      ],
+      "moral": "Visa andra hur du hittade något, inte bara vad du hittade."
+    }
+  },
+  {
+    "id": "butterflys-rainy-picnic",
+    "art": 42,
+    "level": 1,
+    "en": {
+      "title": "The Butterfly’s Rainy Picnic",
+      "value": "Flexibility",
+      "paragraphs": [
+        "Vivi Butterfly kept a big flower ready for a sunny picnic. When rain came, the petals filled with water.",
+        "Vivi was about to send everyone home. Then Moth asked what she had wanted most from the picnic.",
+        "“Some time to sit and talk,” Vivi said. Moth found a wide, dry leaf under a twig.",
+        "They ate their snacks under the leaf while rain tapped overhead. Vivi could hear every word her friends said.",
+        "When the sun came out, nobody rushed to the flower. They were in the middle of a very good story."
+      ],
+      "moral": "A different plan can still give you what you were looking forward to."
+    },
+    "sv": {
+      "title": "Fjärilens regniga picknick",
+      "value": "Att kunna ändra sig",
+      "paragraphs": [
+        "Fjärilen Vivi hade valt en stor blomma till sin picknick i solen. När regnet kom fylldes kronbladen med vatten.",
+        "Vivi skulle just skicka hem alla. Då frågade nattfjärilen vad hon hade sett mest fram emot.",
+        "”Att få sitta och prata en stund”, sa Vivi. Nattfjärilen hittade ett brett, torrt blad under en kvist.",
+        "De åt sitt fika under bladet medan regnet smattrade ovanför. Vivi hörde vartenda ord som vännerna sa.",
+        "När solen kom fram skyndade ingen till blomman. De var mitt i en riktigt bra berättelse."
+      ],
+      "moral": "Även med en ny plan kan du få det du längtade efter."
+    }
+  },
+  {
+    "id": "ant-and-the-crumb",
+    "art": 43,
+    "level": 1,
+    "en": {
+      "title": "The Ant and the Crumb",
+      "value": "Problem-solving",
+      "paragraphs": [
+        "Ari Ant found a crumb as big as his head. He tugged it home until it got stuck between two pebbles.",
+        "He could not pull it through or lift it over. When he took a tiny bite, a piece came off quite easily.",
+        "Ari broke the crumb into three bits. He carried the smallest bit through the gap without touching either pebble.",
+        "On his way back he met his sisters. Each took one of the other pieces.",
+        "At home, they put the bits in a little pile. “Still the same snack,” Ari said. “Just easier to bring.”"
+      ],
+      "moral": "Try a smaller load when the whole thing is too much to carry."
+    },
+    "sv": {
+      "title": "Myran och smulan",
+      "value": "Problemlösning",
+      "paragraphs": [
+        "Myran Ari hittade en smula lika stor som sitt huvud. Han drog den mot hemmet tills den fastnade mellan två små stenar.",
+        "Han kunde varken dra den igenom eller lyfta den över stenarna. När han tog ett litet bett lossnade en bit.",
+        "Ari delade smulan i tre bitar. Han bar den minsta genom öppningen utan att nudda någon av stenarna.",
+        "På vägen tillbaka mötte han sina systrar. De tog varsin bit av det som var kvar.",
+        "Hemma lade de bitarna i en hög. ”Samma mellanmål”, sa Ari. ”Bara lättare att bära.”"
+      ],
+      "moral": "Dela upp lasten om det blir för tungt att bära allt på en gång."
+    }
+  },
+  {
+    "id": "bats-daytime-nap",
+    "art": 44,
+    "level": 1,
+    "en": {
+      "title": "The Bat’s Daytime Nap",
+      "value": "Rest",
+      "paragraphs": [
+        "Bramble Bat had been awake all night. Just as he tucked his wings in, Squirrel called him down to play.",
+        "He tried a game of tag, but he was so sleepy that he tagged a branch. Squirrel looked at the branch and laughed.",
+        "“Can we play this evening?” Bramble asked. “I'd like to, but I need to finish my sleep.”",
+        "He went back to his branch. Squirrel left a pinecone at the foot of the tree to mark their meeting place.",
+        "At sundown, Bramble met her by the pinecone. That time, he knew exactly whom he was chasing."
+      ],
+      "moral": "It is okay to say you need rest before you can join in."
+    },
+    "sv": {
+      "title": "Fladdermusens tupplur",
+      "value": "Vila",
+      "paragraphs": [
+        "Fladdermusen Bramble hade varit vaken hela natten. Just när han vek vingarna om sig ropade Ekorren att han skulle komma ner och leka.",
+        "Han försökte leka kull, men han var så trött att han kullade en gren. Ekorren tittade på grenen och skrattade.",
+        "”Kan vi leka i kväll?” frågade Bramble. ”Jag vill gärna, men jag behöver sova klart.”",
+        "Han gick tillbaka till sin gren. Ekorren lade en kotte nedanför trädet som märke för var de skulle ses.",
+        "När solen gick ner mötte Bramble henne vid kotten. Den här gången visste han precis vem han jagade."
+      ],
+      "moral": "Det är okej att säga att du behöver vila innan du kan vara med."
+    }
+  },
+  {
+    "id": "raccoons-tallest-tower",
+    "art": 45,
+    "level": 2,
+    "en": {
+      "title": "The Raccoon’s Tallest Tower",
+      "value": "Learning together",
+      "paragraphs": [
+        "Rory Raccoon wanted the tallest block tower in the park. His tall blocks looked impressive until the tower fell sideways.",
+        "Near him, a young raccoon had built a short tower that didn't wobble. Rory asked what made it stay up.",
+        "She lifted the top blocks to show him the base. Three wide blocks held up the rest.",
+        "Rory tried the same idea, then put his long block flat across the middle. His new tower held even when the table shook a little.",
+        "He left the widest block beside his neighbor's tower when he went home. She was ready to build a bigger one too."
+      ],
+      "moral": "Ask what worked for someone else, then try it yourself."
+    },
+    "sv": {
+      "title": "Tvättbjörnens högsta torn",
+      "value": "Att lära tillsammans",
+      "paragraphs": [
+        "Tvättbjörnen Rory ville bygga parkens högsta klosstorn. De långa klossarna såg fina ut ända tills tornet välte.",
+        "Bredvid honom hade en liten tvättbjörn byggt ett lågt torn som inte vinglade. Rory frågade hur hon fick det att stå stadigt.",
+        "Hon lyfte bort klossarna överst för att visa botten. Tre breda klossar höll upp resten.",
+        "Rory gjorde likadant och lade sin långa kloss på tvären i mitten. Det nya tornet stod kvar fast bordet skakade lite.",
+        "När Rory gick hem lämnade han den bredaste klossen bredvid hennes torn. Nu ville hon också bygga ett högre torn."
+      ],
+      "moral": "Fråga hur någon annan gjorde och prova sedan själv."
+    }
+  },
+  {
+    "id": "cats-paper-boat",
+    "art": 46,
+    "level": 2,
+    "en": {
+      "title": "The Cat’s Paper Boat",
+      "value": "Letting go",
+      "paragraphs": [
+        "Miso Cat folded a purple boat and set it beside the pond. A little breeze carried it out farther than he expected.",
+        "The paper grew soggy and one side folded in. Miso wanted to reach out, but the boat was too far from the bank.",
+        "He stayed on shore and watched. For a moment the bent sail threw a purple shadow on the water.",
+        "When the boat washed up, he picked it out and put the paper in the bin. Then he drew the shadow in his notebook.",
+        "The next boat he made went in a washbasin. That one stayed afloat all afternoon, though it never made such a lovely shadow."
+      ],
+      "moral": "Something going wrong does not take away what you enjoyed."
+    },
+    "sv": {
+      "title": "Kattens pappersbåt",
+      "value": "Att släppa taget",
+      "paragraphs": [
+        "Katten Miso vek en lila båt och satte den i vattnet vid dammens kant. En vindpust förde den längre ut än han hade tänkt sig.",
+        "Pappret blev blött och ena sidan vek sig. Miso ville sträcka sig efter båten, men den var för långt bort.",
+        "Han stannade på land och tittade. En stund kastade det sneda seglet en lila skugga på vattnet.",
+        "När båten flöt i land tog han upp den och slängde pappret. Sedan ritade han skuggan i sitt ritblock.",
+        "Nästa båt fick segla i en balja. Den flöt hela eftermiddagen, men den gjorde aldrig en lika fin skugga."
+      ],
+      "moral": "Att något går snett tar inte bort det som var fint."
+    }
+  },
+  {
+    "id": "dog-and-the-two-bowls",
+    "art": 47,
+    "level": 2,
+    "en": {
+      "title": "The Dog and the Two Bowls",
+      "value": "Thoughtfulness",
+      "paragraphs": [
+        "Dot Dog set out two bowls for a picnic with her cousin. She filled both with her favorite crunchy biscuits.",
+        "Her cousin came in from a long walk and took a little sniff. “Could I have some water first?” he asked.",
+        "Of course, thought Dot. She put the extra biscuits back in the tin, rinsed a bowl, and filled it with cool water.",
+        "Her cousin drank, then lay in the shade for a few minutes. After that he was ready for a biscuit and a game.",
+        "The next time Dot had a visitor, she set out a bowl of water before she opened the biscuit tin."
+      ],
+      "moral": "Check what a visitor needs instead of guessing."
+    },
+    "sv": {
+      "title": "Hunden och de två skålarna",
+      "value": "Omtanke",
+      "paragraphs": [
+        "Hunden Dot ställde fram två skålar till picknicken med sin kusin. Hon fyllde båda med sina knaprigaste hundkex.",
+        "Kusinen kom tillbaka från en lång promenad och nosade lite. ”Kan jag få lite vatten först?” frågade han.",
+        "Så klart, tänkte Dot. Hon lade tillbaka de extra kexen i burken, sköljde en skål och fyllde den med svalt vatten.",
+        "Kusinen drack och lade sig i skuggan en stund. Sedan var han redo för ett kex och en lek.",
+        "Nästa gång Dot fick besök ställde hon fram vatten innan hon öppnade kexburken."
+      ],
+      "moral": "Fråga vad en gäst behöver i stället för att gissa."
+    }
+  },
+  {
+    "id": "mouses-yellow-umbrella",
+    "art": 48,
+    "level": 2,
+    "en": {
+      "title": "The Mouse’s Yellow Umbrella",
+      "value": "Sharing",
+      "paragraphs": [
+        "Mina Mouse had a bright umbrella that was just big enough for her. She saw her neighbor rushing along with a wet paper bag.",
+        "“Would you like to walk under my umbrella?” Mina called. “Only if my bag fits,” said her neighbor. “It's full of flour.”",
+        "They tried it. Mina's left ear stuck out, and her neighbor's right ear stuck out. The bag stayed dry in the middle.",
+        "At the bakery, the neighbor tipped the flour into a bowl and handed Mina a towel for her ear.",
+        "Later, Mina got a warm roll from the first batch. “I knew that flour was worth keeping dry,” she said."
+      ],
+      "moral": "Ask before helping, then find a way that works for both of you."
+    },
+    "sv": {
+      "title": "Musens gula paraply",
+      "value": "Att dela med sig",
+      "paragraphs": [
+        "Musen Mina hade ett gult paraply som var precis lagom för henne. Hon såg sin granne skynda förbi med en blöt papperspåse.",
+        "”Vill du gå under mitt paraply?” ropade Mina. ”Bara om påsen får plats”, sa grannen. ”Den är full med mjöl.”",
+        "De provade. Minas vänstra öra stack ut och grannens högra öra stack ut. Påsen höll sig torr i mitten.",
+        "I bageriet hällde grannen mjölet i en skål och gav Mina en handduk till örat.",
+        "Senare fick Mina en varm fralla från första plåten. ”Jag visste att det var värt att hålla mjölet torrt”, sa hon."
+      ],
+      "moral": "Fråga först om någon vill ha hjälp och hitta sedan ett sätt som passar er båda."
+    }
+  },
+  {
+    "id": "alpacas-apple-basket",
+    "art": 49,
+    "level": 2,
+    "en": {
+      "title": "The Alpaca’s Apple Basket",
+      "value": "Honesty with yourself",
+      "paragraphs": [
+        "Alma Alpaca said she could carry all the orchard apples in one basket. She piled them right up to the handle.",
+        "The basket felt heavy. When she lifted one end, three apples tumbled onto the grass.",
+        "“I said I could take them all,” Alma told her friend. “But I think I can carry about half.”",
+        "Her friend brought a second basket. They split the apples, and neither had to stop to rest on the way to the kitchen.",
+        "When they came back for more, Alma filled only to the middle. She only had to count the trips, not chase apples down the hill."
+      ],
+      "moral": "Tell people what you can manage before you take on too much."
+    },
+    "sv": {
+      "title": "Alpackans äppelkorg",
+      "value": "Att känna sina gränser",
+      "paragraphs": [
+        "Alpackan Alma sa att hon kunde bära alla äpplen i en enda korg. Hon staplade dem ända upp till handtaget.",
+        "Korgen var tung. När hon lyfte ena sidan rullade tre äpplen ner i gräset.",
+        "”Jag sa att jag kunde bära alla”, sa Alma till sin vän. ”Men jag tror att jag orkar ungefär hälften.”",
+        "Vännen hämtade en korg till. De delade upp äpplena och ingen behövde stanna för att vila på vägen till köket.",
+        "När de kom tillbaka efter fler fyllde Alma korgen till hälften. Nu behövde hon bara räkna turerna, inte jaga äpplen nedför backen."
+      ],
+      "moral": "Berätta vad du orkar innan du tar på dig för mycket."
+    }
+  },
+  {
+    "id": "dragons-birthday-candle",
+    "art": 50,
+    "level": 2,
+    "en": {
+      "title": "The Dragon’s Birthday Candle",
+      "value": "Care",
+      "paragraphs": [
+        "Dizzy Dragon put one pink candle on his sister's cake. He was proud that he could light candles with a puff.",
+        "Before he tried, his sister pointed at the paper flags over the table. “A big puff might reach those,” she said.",
+        "Dizzy moved back. He asked their grown-up to light the candle instead and closed his mouth around the puff he had saved.",
+        "His sister blew the candle out with one little breath. Dizzy gave the frosting dragon a smile as wide as his own.",
+        "At the party he still made everyone cheer. He did it by carrying the cake without losing a single berry."
+      ],
+      "moral": "Gentle help can be more useful than showing how much you can do."
+    },
+    "sv": {
+      "title": "Drakens födelsedagsljus",
+      "value": "Varsamhet",
+      "paragraphs": [
+        "Draken Dizzy satte ett rosa ljus på sin systers tårta. Han var stolt över att han kunde tända ljus med en liten pust.",
+        "Innan han hann försöka pekade systern på pappersflaggorna över bordet. ”En stor pust kan nå ända dit”, sa hon.",
+        "Dizzy backade. Han bad en vuxen att tända ljuset i stället och höll munnen stängd så att pusten stannade kvar.",
+        "Systern blåste ut ljuset med ett litet andetag. Dizzy gav marsipandrakens mun ett leende lika brett som sitt eget.",
+        "På kalaset fick han ändå alla att hurra. Han bar fram tårtan utan att tappa ett enda bär."
+      ],
+      "moral": "Att hjälpa försiktigt kan vara bättre än att visa hur mycket du kan."
+    }
+  },
+  {
+    "id": "unicorns-stepping-stone-path",
+    "art": 51,
+    "level": 2,
+    "en": {
+      "title": "The Unicorn’s Stepping-Stone Path",
+      "value": "Helping without taking over",
+      "paragraphs": [
+        "Uma Unicorn and Little Foal found a row of colorful stepping stones across a muddy patch.",
+        "Uma offered to carry him. “I can step on them,” he said, “but will you wait while I choose where to put my feet?”",
+        "Uma waited. Little Foal picked a wide blue stone, then the flat yellow one. One purple stone felt too far, so he tried a green one.",
+        "At the end he looked back at the stones he had used. The route made a funny zigzag.",
+        "On the way home, he led Uma along it. He only asked her to wait once, at the purple stone."
+      ],
+      "moral": "Offer the help someone asks for, then let them have a go."
+    },
+    "sv": {
+      "title": "Enhörningens väg över stenarna",
+      "value": "Att hjälpa lagom",
+      "paragraphs": [
+        "Enhörningen Uma och lilla Fölet hittade en rad färgglada stenar över en lerig fläck.",
+        "Uma erbjöd sig att bära honom. ”Jag kan gå på stenarna”, sa han, ”men kan du vänta medan jag väljer var jag ska sätta hovarna?”",
+        "Uma väntade. Fölet valde en bred blå sten och sedan den platta gula. En lila sten låg för långt bort, så han valde en grön.",
+        "När han kom fram såg han tillbaka på stenarna han hade valt. Vägen blev en rolig sicksack.",
+        "På vägen hem visade han Uma vilken väg hon skulle ta. Han bad henne vänta bara en gång, vid den lila stenen."
+      ],
+      "moral": "Ge den hjälp någon ber om och låt dem sedan prova själva."
+    }
+  },
+  {
+    "id": "robots-first-seedling",
+    "art": 52,
+    "level": 1,
+    "en": {
+      "title": "The Robot’s First Seedling",
+      "value": "Careful practice",
+      "paragraphs": [
+        "Rolo Robot gave his seedling one cup of water every morning. One day the leaves began to droop.",
+        "Rolo reached for the cup again. The gardener asked him to feel the soil first. It was wet and cold.",
+        "Rolo stopped watering. When the soil had dried a little, he checked it again and gave the seedling just a small drink.",
+        "He made a new card for himself. It said, “Check the soil,” instead of “Pour a cup.”",
+        "A fresh leaf opened the next week. Rolo checked the soil before he did his happy dance. It didn't need water that day."
+      ],
+      "moral": "Check what has changed before doing the same thing again."
+    },
+    "sv": {
+      "title": "Robotens första planta",
+      "value": "Att prova och lära",
+      "paragraphs": [
+        "Roboten Rolo gav sin planta en kopp vatten varje morgon. En dag började bladen hänga.",
+        "Rolo sträckte sig efter koppen igen. Trädgårdsmästaren bad honom känna på jorden först. Den var blöt och kall.",
+        "Rolo lät bli att vattna. När jorden hade torkat lite kände han efter igen och gav plantan bara en liten skvätt.",
+        "Han skrev en ny lapp åt sig själv. På den stod ”Känn på jorden” i stället för ”Häll i en kopp vatten”.",
+        "Veckan därpå vecklade ett nytt blad ut sig. Rolo kände på jorden innan han dansade sin glädjedans. Den behövde inget vatten den dagen."
+      ],
+      "moral": "Titta efter vad som har ändrats innan du gör likadant igen."
+    }
+  },
+  {
+    "id": "little-trains-extra-stop",
+    "art": 53,
+    "level": 2,
+    "en": {
+      "title": "The Little Train’s Extra Stop",
+      "value": "Keeping promises",
+      "paragraphs": [
+        "Tuck Train promised to pick up Grandma at Daisy Halt. His new route was faster, but it skipped that stop.",
+        "He saw Grandma's name on his list just before he reached the station. He asked the station keeper what to do.",
+        "She called Grandma and told her when the next train would come. Then she arranged for Tuck to meet them both at the next station.",
+        "Tuck was there when Grandma arrived. “Thank you for the message,” she said. “I knew just where to wait.”",
+        "The next morning, Tuck read his whole route before he made any promises. Daisy Halt was back on his list."
+      ],
+      "moral": "If you need to change a plan, tell the people who are counting on it."
+    },
+    "sv": {
+      "title": "Det lilla tågets extra stopp",
+      "value": "Att hålla löften",
+      "paragraphs": [
+        "Tåget Tuck hade lovat att hämta mormor vid Tusenskönans hållplats. Hans nya väg gick snabbare, men han skulle inte stanna där.",
+        "Precis innan han kom fram såg han mormors namn på sin lista. Han frågade stationsvärden vad han skulle göra.",
+        "Hon ringde mormor och berättade när nästa tåg gick. Sedan ordnade hon så att Tuck kunde möta dem båda vid nästa station.",
+        "Tuck stod där när mormor kom. ”Tack för att jag fick veta”, sa hon. ”Då visste jag var jag skulle vänta.”",
+        "Nästa morgon läste Tuck hela tidtabellen innan han lovade något. Tusenskönans hållplats fanns med igen."
+      ],
+      "moral": "Om en plan ändras behöver de som räknar med dig få veta det."
+    }
+  },
+  {
+    "id": "moon-and-the-little-star",
+    "art": 54,
+    "level": 2,
+    "en": {
+      "title": "The Moon and the Little Star",
+      "value": "Friendship",
+      "paragraphs": [
+        "The Little Star liked to shine beside the Moon. One evening a thick cloud covered the Moon from top to bottom.",
+        "“Are you gone?” called the Star. From behind the cloud, the Moon called back, “I'm still here.”",
+        "They agreed to meet above the tallest pine the next clear night. It was a tree both of them could find.",
+        "The cloud stayed all evening. But the Star had a place to look the next night, and there was the Moon, right above the pine.",
+        "After that, they looked for the tree whenever clouds came in. The Star called it their meeting tree."
+      ],
+      "moral": "Even when you cannot see a friend, you can remember how to find them again."
+    },
+    "sv": {
+      "title": "Månen och den lilla stjärnan",
+      "value": "Vänskap",
+      "paragraphs": [
+        "Den lilla stjärnan tyckte om att lysa bredvid månen. En kväll gömde ett tjockt moln hela månen.",
+        "”Är du borta?” ropade stjärnan. ”Jag är kvar”, svarade månen bakom molnet.",
+        "De bestämde sig för att ses ovanför den högsta tallen nästa klara kväll. Det trädet kunde båda hitta.",
+        "Molnet låg kvar hela kvällen. Men nästa kväll visste stjärnan var den skulle titta. Där var månen, alldeles ovanför tallen.",
+        "Efter det letade de efter tallen när molnen kom. Stjärnan kallade den för deras mötesträd."
+      ],
+      "moral": "Även när du inte ser en vän kan du komma ihåg var ni ska ses igen."
+    }
   }
 ]
