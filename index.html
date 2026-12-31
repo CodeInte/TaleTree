@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <title>TaleTree • Story library</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="192.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="stories.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <button id="home" lang="en"><svg viewBox="0 0 54 48" width="50" aria-hidden="true">
+      <path fill="#159773" d="M26 24Q6 23 7 5Q28 5 26 24M28 19Q28 1 47 1Q46 19 28 19"/>
+      <path fill="#116155" d="M2 20Q15 19 25 28V46Q15 39 2 39M52 20Q39 19 29 28V46Q39 39 52 39"/>
+      <circle cx="34" cy="23" r="3" fill="#ffad38"/></svg>Tale<span>Tree</span></button>
+    <nav id="tabs"></nav>
+    <div class="tools">
+      <button id="language" aria-haspopup="dialog"></button>
+      <button id="stars"></button>
+    </div>
+  </div></header>
+  <main class="wrap" id="content"></main>
+  <footer class="wrap"><button id="install"></button></footer>
+  <dialog id="modal"><form method="dialog"><div id="message"></div><button class="primary" id="close">OK</button></form></dialog>
+  <noscript>Enable JavaScript to read. Aktivera JavaScript för att läsa.</noscript>
+</body>
+</html>
