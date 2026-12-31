@@ -1,0 +1,205 @@
+[
+  {
+    "id": "tiger-teacher",
+    "art": 0,
+    "level": 1,
+    "en": {
+      "title": "The Tiger’s Tiny Teacher",
+      "value": "Patience",
+      "paragraphs": [
+        "Tara the tiger wanted to catch a fish. She jumped into the pond. Splash! All the fish swam away.",
+        "A tiny kingfisher sat on a branch. “Sit with me,” he said. “Let the water grow still.”",
+        "Tara sat on the bank. Her tail went swish, swish. The little bird looked at her tail. Tara tucked it under her paw.",
+        "Soon she could see a silver fish. Then she saw ten more! “How did you learn to wait?” she asked.",
+        "“One breath at a time,” said the bird. Tara took a slow breath. This time, she saw the whole pond come to life."
+      ],
+      "moral": "When we slow down, we notice more."
+    },
+    "sv": {
+      "title": "Tigerns lilla lärare",
+      "value": "Tålamod",
+      "paragraphs": [
+        "Tigern Tara ville fånga en fisk. Hon hoppade ner i dammen. Plask! Alla fiskar simmade bort.",
+        "En liten kungsfiskare satt på en gren. ”Sätt dig hos mig”, sa han. ”Vänta tills vattnet blir stilla.”",
+        "Tara satte sig vid dammen. Svansen for fram och tillbaka. Fågeln tittade på svansen. Tara lade den under tassen.",
+        "Snart såg hon en blank fisk. Sedan såg hon tio till! ”Hur lärde du dig att vänta?” frågade hon.",
+        "”Ett andetag i taget”, sa fågeln. Tara tog ett lugnt andetag. Nu såg hon hur hela dammen fick liv."
+      ],
+      "moral": "När vi tar det lugnt ser vi mer."
+    }
+  },
+  {
+    "id": "clever-monkey",
+    "art": 1,
+    "level": 1,
+    "en": {
+      "title": "The Clever Monkey",
+      "value": "Clever thinking",
+      "paragraphs": [
+        "Mani found a ripe mango on a branch. It was just out of reach. Below the tree ran a deep river.",
+        "“Jump!” called a parrot. Mani looked down. He could not swim. He sat back to think.",
+        "A round leaf fell into the river. It floated like a little boat. Mani had an idea.",
+        "He held a big leaf under the mango. With a stick, he gave the fruit a tap. Plop! It fell into his leaf.",
+        "Mani shared the mango with the parrot. “That was a good jump,” said the parrot. “The mango did it for you!”"
+      ],
+      "moral": "Stop and think before you act."
+    },
+    "sv": {
+      "title": "Den kloka apan",
+      "value": "Klokhet",
+      "paragraphs": [
+        "Apan Mani såg en mogen mango på en gren. Han nådde inte riktigt fram. Under trädet rann en djup flod.",
+        "”Hoppa!” ropade en papegoja. Mani såg ner. Han kunde inte simma. Han satte sig och tänkte.",
+        "Ett runt löv föll ner i floden. Det flöt som en liten båt. Mani fick en idé.",
+        "Han höll ett stort löv under mangon. Med en pinne petade han på frukten. Plopp! Den föll ner i lövet.",
+        "Mani delade mangon med papegojan. ”Vilket fint hopp”, sa papegojan. ”Mangon hoppade åt dig!”"
+      ],
+      "moral": "Tänk efter innan du gör något."
+    }
+  },
+  {
+    "id": "elephants-gift",
+    "art": 2,
+    "level": 1,
+    "en": {
+      "title": "The Elephant’s Gift",
+      "value": "Kindness",
+      "paragraphs": [
+        "Every day, Leela the elephant walked to the well. One hot day she saw a pup in the shade.",
+        "“I am so thirsty,” he said. Leela filled her trunk with water. But where could she put it?",
+        "The pup dug a little hole. Leela filled it. The dry sand drank every drop!",
+        "Leela saw half a coconut shell. She washed it and filled it up. The pup lapped up the cool water.",
+        "The next day, Leela saw a row of shells by the well. The pup was filling them for the birds."
+      ],
+      "moral": "One kind act can lead to another."
+    },
+    "sv": {
+      "title": "Elefantens gåva",
+      "value": "Vänlighet",
+      "paragraphs": [
+        "Varje dag gick elefanten Leela till brunnen. En het dag såg hon en valp i skuggan.",
+        "”Jag är så törstig”, sa han. Leela fyllde snabeln med vatten. Men var skulle hon hälla det?",
+        "Valpen grävde en liten grop. Leela fyllde den. Den torra sanden sög upp varenda droppe!",
+        "Leela såg skalet av en halv kokosnöt. Hon sköljde det och fyllde det. Valpen drack det svala vattnet.",
+        "Nästa dag såg Leela en rad med skal vid brunnen. Valpen fyllde dem åt fåglarna."
+      ],
+      "moral": "När du är snäll vill andra också vara snälla."
+    }
+  },
+  {
+    "id": "lion-drum",
+    "art": 3,
+    "level": 1,
+    "en": {
+      "title": "The Lion and the Drum",
+      "value": "Courage",
+      "paragraphs": [
+        "Boom! A loud sound shook the grass. Ravi the lion hid behind a rock. Boom! What was that?",
+        "“A giant!” cried a deer. “Did you see it?” asked Ravi. The deer shook her head.",
+        "Ravi felt his knees shake. “Will you come with me?” he asked. Together they took a small step.",
+        "There was no giant. Under a tree lay an old drum. When the wind blew, a branch hit the drum.",
+        "Ravi tapped it with his paw. Boom! The deer began to dance. Soon the whole forest was dancing."
+      ],
+      "moral": "You can feel scared and still be brave."
+    },
+    "sv": {
+      "title": "Lejonet och trumman",
+      "value": "Mod",
+      "paragraphs": [
+        "Bom! Ett högt ljud fick gräset att darra. Lejonet Ravi gömde sig bakom en sten. Bom! Vad var det?",
+        "”En jätte!” ropade en hjort. ”Såg du den?” frågade Ravi. Hjorten skakade på huvudet.",
+        "Ravi kände hur knäna skakade. ”Vill du följa med mig?” frågade han. Tillsammans tog de ett litet steg.",
+        "Där fanns ingen jätte. Under ett träd låg en gammal trumma. När det blåste slog en gren mot trumman.",
+        "Ravi slog med tassen. Bom! Hjorten började dansa. Snart dansade hela skogen."
+      ],
+      "moral": "Du kan vara rädd och ändå vara modig."
+    }
+  },
+  {
+    "id": "two-birds",
+    "art": 4,
+    "level": 2,
+    "en": {
+      "title": "Two Birds, One Nest",
+      "value": "Teamwork",
+      "paragraphs": [
+        "Pia had a pile of soft grass. Her brother had a pile of sticks. Each bird wanted to make the best nest.",
+        "Pia made a soft bed. A gust of wind blew it away. Her brother made a strong bed. Ouch! It was too hard.",
+        "“May I try some of your grass?” he asked. “May I use some sticks?” asked Pia.",
+        "They made a ring of sticks. Pia tucked the grass inside. Both birds hopped in. It was just right.",
+        "The wind blew again. The nest held fast. Side by side, the two birds fell asleep."
+      ],
+      "moral": "We can do more when we work together."
+    },
+    "sv": {
+      "title": "Två fåglar, ett bo",
+      "value": "Samarbete",
+      "paragraphs": [
+        "Pia hade en hög med mjukt gräs. Hennes bror hade en hög med pinnar. Båda ville bygga det bästa boet.",
+        "Pia gjorde en mjuk säng. Vinden blåste bort den. Hennes bror gjorde en stadig säng. Aj! Den var för hård.",
+        "”Får jag lite gräs?” frågade han. ”Får jag några pinnar?” frågade Pia.",
+        "De gjorde en ring av pinnar. Pia lade gräs i ringen. Båda hoppade in. Det blev precis lagom.",
+        "Det blåste igen. Boet satt fast. De två fåglarna somnade sida vid sida."
+      ],
+      "moral": "Vi kan göra mer när vi hjälps åt."
+    }
+  },
+  {
+    "id": "rabbits-kite",
+    "art": 5,
+    "level": 2,
+    "en": {
+      "title": "The Rabbit’s Red Kite",
+      "value": "Honesty",
+      "paragraphs": [
+        "A red kite landed by Rani’s feet. It had a long tail with three yellow bows.",
+        "Rani had always wanted a kite. She held the string and ran. Up it went!",
+        "A little goat came by. “Have you seen my kite?” he asked. Rani stopped. She wanted one more turn.",
+        "Then she saw a yellow bow in his hoof. “Is this yours?” she asked. The goat gave a happy little jump.",
+        "“I made it with my sister,” he said. “Can you help me fly it?” All afternoon they took turns with the kite."
+      ],
+      "moral": "Telling the truth helps us trust each other."
+    },
+    "sv": {
+      "title": "Kaninens röda drake",
+      "value": "Ärlighet",
+      "paragraphs": [
+        "En röd drake landade vid kaninen Ranis fötter. Den hade en lång svans med tre gula rosetter.",
+        "Rani hade alltid velat ha en drake. Hon tog tag i snöret och sprang. Draken steg mot himlen!",
+        "En liten get kom förbi. ”Har du sett min drake?” frågade han. Rani stannade. Hon ville springa en gång till.",
+        "Då såg hon en gul rosett i hans klöv. ”Är den här din?” frågade hon. Geten hoppade av glädje.",
+        "”Min syster och jag gjorde den”, sa han. ”Vill du hjälpa mig att flyga den?” Hela dagen turades de om."
+      ],
+      "moral": "När vi talar sanning kan vi lita på varandra."
+    }
+  },
+  {
+    "id": "turtles-seed",
+    "art": 6,
+    "level": 2,
+    "en": {
+      "title": "The Turtle’s Seed",
+      "value": "Sharing",
+      "paragraphs": [
+        "A turtle named Dev had one last pea. He was about to eat it when a mouse came to his door.",
+        "“Can we share?” she asked. Dev looked at the tiny pea. “Let us plant it instead!”",
+        "The mouse dug a hole. Dev put the pea in it. Each day they gave it water.",
+        "A green shoot came up. Then came white flowers. At last, fat green pods hung from the plant.",
+        "They made pea soup for all their friends. And this time they saved two peas to plant."
+      ],
+      "moral": "When we share, a little can grow into a lot."
+    },
+    "sv": {
+      "title": "Sköldpaddans frö",
+      "value": "Dela med sig",
+      "paragraphs": [
+        "Sköldpaddan Dev hade en enda ärta kvar. Just när han skulle äta den kom en mus till hans dörr.",
+        "”Kan vi dela?” frågade hon. Dev såg på den lilla ärtan. ”Vi kan så den i stället!”",
+        "Musen grävde en grop. Dev lade i ärtan. Varje dag vattnade de den.",
+        "Ett grönt skott kom upp. Sedan kom vita blommor. Till slut hängde tjocka gröna skidor på plantan.",
+        "De lagade ärtsoppa åt alla sina vänner. Den här gången sparade de två ärtor att så."
+      ],
+      "moral": "När vi delar med oss kan lite bli mycket."
+    }
+  }
+]
