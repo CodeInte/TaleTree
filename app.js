@@ -1,244 +1,626 @@
+import { LANGUAGES } from './i18n.js';
+import {
+  state,
+  stories,
+  saveState,
+  currentLang,
+  otherLang,
+  tr,
+  initStore,
+  visibleStories,
+  storyStars,
+  markDone,
+  activeStreak,
+  inBasket,
+  toggleBasketWord,
+  removeBasketItem,
+  cleanToken
+} from './store.js';
+import { icon, illustration, livingTreeSvg, treeStageInfo } from './art.js';
+import {
+  speechState,
+  onSpeechChange,
+  stopSpeech,
+  speakWordText,
+  startNarration,
+  playPop,
+  playFanfare
+} from './audio.js';
+import { openPracticeGame } from './practice.js';
+import { applyTheme, bindSettings } from './settings.js';
+
 const $ = id => document.getElementById(id);
-const saved = JSON.parse(localStorage.getItem('taletree') || '{"lang":0,"likes":[],"done":[],"speed":0.85,"large":false}');
-const save = () => localStorage.setItem('taletree', JSON.stringify(saved));
-const text = (en, sv) => saved.lang ? sv : en;
-const language = () => text('en-IN','sv-SE');
-const icons = {
-  book:'M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',
-  heart:'M12 21C-6 10 5 -2 12 6C19 -2 30 10 12 21Z',
-  star:'M12 2L15 8.5L22 9L17 14L18.4 21L12 17.5L5.6 21L7 14L2 9L9 8.5Z',
-  globe:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',
-  down:'M6 9L12 15L18 9', back:'M20 12H4M11 5L4 12L11 19',
-  play:'M6 3L21 12L6 21Z', pause:'M6 4H9V20H6ZM15 4H18V20H15Z',
-  clock:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M12 6V12L16 14',
-  sun:'M18 12A6 6 0 1 1 6 12A6 6 0 1 1 18 12M12 1V3M12 21V23M1 12H3M21 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4'
-};
-function icon(name, fill='none') {
-  return `<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="${fill}"><path d="${icons[name]}"/></svg>`;
+const starFilled = icon('star', '#ffbd25');
+const starEmpty = icon('star', 'none');
+
+let activeTab = 'all'; // 'all' | 'liked' | 'basket'
+let selectedValue = '';
+let words = [];
+let activeWordEl = null;
+
+function escapeHTML(v) {
+  return String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 }
-const star = icon('star','#ffbd25');
-const library = () => text('Library','Bibliotek');
-const favourites = () => text('Favourites','Favoriter');
-let likedOnly = false;
-const current = () => location.hash.match(/^#story-(\d+)$/)?.[1];
-const key = id => `${language()}-${id}`;
-const daily = Math.floor(Date.now()/86400000) % tales.length;
-function updateStars() {
-  $('stars').innerHTML = star + saved.done.length;
-  $('stars').ariaLabel = text('My stars','Mina stjärnor') + ': ' + saved.done.length;
+
+function currentStoryId() {
+  const m = location.hash.match(/^#story-(.+)$/);
+  return m ? decodeURIComponent(m[1]) : null;
 }
-function likeButton(id) {
-  const on = saved.likes.includes(id);
-  return `<button class="like" data-like="${id}" aria-label="${favourites()}: ${tales[id][saved.lang][0]}" aria-pressed="${on}">${icon('heart',on?'currentColor':'none')}</button>`;
-}
-function card(id) {
-  const [title,value,...parts] = tales[id][saved.lang];
-  const minutes = Math.ceil(parts.join(' ').split(/\s+/).length / 65);
-  return `<article class="card c${id}">
-    <a href="#story-${id}">${scene(id)}
-      <div class="info"><h3>${title}</h3>
-      <div class="meta"><span class="tag">${value}</span>${saved.done.includes(key(id))?star:''}${icon('clock')}${minutes} min</div></div>
-    </a>${likeButton(id)}</article>`;
-}
-function shelf() {
-  const ids = tales.map((_,i)=>i).filter(i=>likedOnly?saved.likes.includes(i):i!==daily);
-  $('content').innerHTML = (likedOnly?'':`<section class="hero c${daily}">
-    ${scene(daily)}<div class="intro">
-    <div class="badge">${icon('sun','#ffcc49')}${text('Story of the day','Dagens saga')}</div>
-    <h1>${tales[daily][saved.lang][0]}</h1>
-    <a class="primary" href="#story-${daily}">${icon('book')}${text('Read story','Läs sagan')}</a>
-    </div></section>`)+
-    `<h2>${likedOnly?favourites():text('Explore stories','Upptäck sagor')}</h2>
-    <div class="grid">${ids.map(card).join('')}</div>`+
-    (ids.length?'':`<p>${text('Tap a heart to save a story here.','Tryck på ett hjärta för att spara en saga här.')}</p>`);
-}
-function render() {
-  stop();
-  const id = Number(current());
-  const story = tales[id]?.[saved.lang];
-  document.documentElement.lang = language();
-  document.title = `TaleTree • ${story?.[0] || (likedOnly?favourites():library())}`;
-  $('tabs').innerHTML = `<button id="all" class="${!likedOnly?'selected':''}">${icon('book')}${library()}</button>
-    <button id="liked" class="${likedOnly?'selected':''}">${icon('heart')}${favourites()}</button>`;
-  $('all').onclick = () => home(false);
-  $('liked').onclick = () => home(true);
-  $('language').innerHTML = icon('globe')+text('English','Svenska')+icon('down');
-  $('install').textContent = text('Install TaleTree','Installera TaleTree');
-  updateStars();
-  if (story) reader(id,story);
-  else shelf();
-}
-function home(likes) {
-  likedOnly = likes;
-  if (location.hash) history.replaceState(null,'',location.pathname+location.search);
-  render();
-  window.scrollTo(0,0);
-}
-$('home').onclick = () => home(false);
-window.onhashchange = () => { render(); window.scrollTo(0,0); };
-$('content').onclick = e => {
-  const button = e.target.closest('[data-like]');
-  if (!button) return;
-  const id = Number(button.dataset.like);
-  saved.likes = saved.likes.includes(id)?saved.likes.filter(n=>n!==id):[...saved.likes,id];
-  save();
-  if (likedOnly && !current()) shelf();
-  else button.outerHTML = likeButton(id);
-};
-function message(html) {
-  stop();
+
+function showMessage(html) {
+  stopAllAudio(false);
   $('message').innerHTML = html;
   $('modal').showModal();
 }
-$('language').onclick = () => {
-  message(`<h2>${text('Language','Språk')}</h2><button value="0" lang="en-IN">English (India)</button><button value="1" lang="sv">Svenska</button>`);
-  $('message').onclick = e => {
-    if (!e.target.matches('button')) return;
-    saved.lang = Number(e.target.value);
-    save();
-    render();
-  };
-};
-$('modal').onclose = () => { $('message').onclick = null; };
-$('stars').onclick = () => message(`<h2>${star} ${saved.done.length} / ${tales.length*2}</h2>`+
-  text('Finish each story in both languages to collect two stars.','Läs klart varje saga på båda språken för att få två stjärnor.'));
-$('install').onclick = () => message('<h2>TaleTree</h2>'+text(
-  'In Chrome on Android, tap ⋮ → Add to Home screen → Install. Download English (India) and Swedish voices in Android’s text-to-speech settings for offline listening.',
-  'Öppna i Chrome på Android. Tryck på ⋮ → Lägg till på startskärmen → Installera. Hämta svenska och engelska (Indien) i Androids inställningar för text till tal för att lyssna offline.'));
 
-const synth = window.speechSynthesis;
-let session = 0, timer, activeWord, playing = false, position = 0, words = [];
-function controls() {
-  if (!$('listen')) return;
-  $('listen').innerHTML = playing ? icon('pause','currentColor')+text('Pause','Pausa'):
-    icon('play','currentColor')+(position?text('Resume','Fortsätt'):text('Read aloud','Lyssna'));
+function showSpeechError() {
+  showMessage(`<p>${escapeHTML(tr('speechError'))}</p>`);
 }
-function stop() {
-  session++;
-  clearTimeout(timer);
-  synth?.cancel();
-  playing = false;
-  activeWord?.classList.remove('active');
-  controls();
+
+function clearHighlights() {
+  activeWordEl?.classList.remove('active');
+  activeWordEl = null;
+  document.querySelectorAll('.word.echo-sentence').forEach(el => el.classList.remove('echo-sentence'));
+  const echoBar = $('echoBar');
+  if (echoBar) echoBar.hidden = true;
 }
-function highlight(index) {
-  activeWord?.classList.remove('active');
-  activeWord = words[index];
-  activeWord.classList.add('active');
-  const rect = activeWord.getBoundingClientRect();
-  if (rect.top < $('player').offsetHeight || rect.bottom > innerHeight-12)
-    activeWord.scrollIntoView({block:'center'});
-}
-function speechError() {
-  message(text('Could not play audio. Check your device’s text-to-speech voice for English (India).',
-    'Kunde inte spela upp ljudet. Kontrollera att en svensk röst finns för text till tal.'));
-}
-function speak(single) {
-  stop();
-  if (!synth || !window.SpeechSynthesisUtterance) return speechError();
-  const run = session;
-  playing = single === undefined;
-  controls();
-  const voice = synth.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===language().toLowerCase())
-    .sort((a,b)=>Number(b.localService)-Number(a.localService))[0];
-  function next() {
-    if (run!==session) return;
-    const start = single ?? position;
-    let end = start+1;
-    while (playing && end<words.length && !/[.!?]”?$/.test(words[end-1].textContent)) end++;
-    const tokens = words.slice(start,end).map(w=>w.textContent);
-    const utter = new SpeechSynthesisUtterance(playing?tokens.join(' '):tokens[0].replace(/[^\p{L}’]/gu,''));
-    utter.lang = language();
-    if (voice) utter.voice = voice;
-    utter.rate = saved.speed;
-    let timed = false;
-    function mark(n) {
-      if (playing) position = start+n;
-      highlight(start+n);
-    }
-    // Some Android voices emit no word boundaries, or just one at index zero.
-    function estimate(n) {
-      if (run!==session || timed) return;
-      mark(n);
-      if (n+1<tokens.length) timer = setTimeout(()=>estimate(n+1),(185+tokens[n].length*45)/utter.rate);
-    }
-    utter.onstart = () => estimate(0);
-    utter.onboundary = e => {
-      if (run!==session || !e.charIndex || e.name==='sentence') return;
-      timed = true;
-      clearTimeout(timer);
-      const offset = utter.text.slice(0,e.charIndex).split(' ').length-1;
-      mark(Math.min(offset,tokens.length-1));
-    };
-    utter.onerror = () => { if (run===session) speechError(); };
-    utter.onend = () => {
-      if (run!==session) return;
-      clearTimeout(timer);
-      if (!playing) return stop();
-      if (end===words.length) {
-        position = 0;
-        stop();
-        finish();
-      } else {
-        position = end;
-        next();
-      }
-    };
-    synth.speak(utter);
+
+function hideWordMagic() {
+  const wm = $('wordMagic');
+  if (wm) {
+    wm.hidden = true;
+    wm.innerHTML = '';
   }
-  timer = setTimeout(next,30);
 }
-function finish() {
-  stop();
-  position = 0;
-  controls();
-  const id = key(current());
-  if (!saved.done.includes(id)) {
-    saved.done.push(id);
-    save();
-    updateStars();
+
+function stopAllAudio(resetPos = false) {
+  stopSpeech(resetPos);
+  clearHighlights();
+}
+
+function updateHeaderStats() {
+  const streak = activeStreak();
+  const streakBadge = streak > 0 ? `<span class="streak-chip">${icon('flame', '#ff6b35')}${streak}</span>` : '';
+  $('stars').innerHTML = `${starFilled}<span>${state.done.length}</span>${streakBadge}`;
+  $('stars').ariaLabel = `${tr('myTree')}: ${state.done.length}`;
+}
+
+function renderTabs() {
+  const basketCount = state.basket.length ? `<span class="count-pill">${state.basket.length}</span>` : '';
+  const inStory = Boolean(currentStoryId());
+  $('tabs').innerHTML = `
+    <button type="button" data-tab="all" class="${!inStory && activeTab === 'all' ? 'selected' : ''}">${icon('book')}${tr('library')}</button>
+    <button type="button" data-tab="liked" class="${!inStory && activeTab === 'liked' ? 'selected' : ''}">${icon('heart')}${tr('favourites')}</button>
+    <button type="button" data-tab="basket" class="${!inStory && activeTab === 'basket' ? 'selected' : ''}">${icon('basket')}${tr('wordBasket')}${basketCount}</button>`;
+}
+
+function likeButton(story) {
+  const block = story[currentLang().key] || story.en || story.sv;
+  const on = state.likes.includes(story.id);
+  return `<button type="button" class="like" data-like="${escapeHTML(story.id)}" aria-label="${escapeHTML(tr('favourites') + ': ' + block.title)}" aria-pressed="${on}">${icon('heart', on ? 'currentColor' : 'none')}</button>`;
+}
+
+function masteryIcons(story) {
+  const { items } = storyStars(story);
+  return `<span class="mastery" title="${items.map(i => `${i.earned ? '★' : '☆'} ${i.label}`).join(' • ')}">
+    ${items.map(i => `<span class="m-star ${i.earned ? 'earned' : ''}">${i.earned ? starFilled : starEmpty}</span>`).join('')}
+  </span>`;
+}
+
+function renderCard(story) {
+  const block = story[currentLang().key];
+  const wordCount = [...block.paragraphs, block.moral].join(' ').split(/\s+/).length;
+  const minutes = Math.max(1, Math.ceil(wordCount / 65));
+  return `<article class="card c${story.art % 7}">
+    <a href="#story-${encodeURIComponent(story.id)}">${illustration(story)}
+      <div class="info">
+        <h3>${escapeHTML(block.title)}</h3>
+        <div class="meta">
+          <span class="tag">${escapeHTML(block.value)}</span>
+          ${masteryIcons(story)}
+          <span class="time">${icon('clock')}${minutes} min</span>
+        </div>
+      </div>
+    </a>${likeButton(story)}</article>`;
+}
+
+function renderBasket() {
+  if (!state.basket.length) {
+    $('content').innerHTML = `<h2>${tr('wordBasket')}</h2><p class="empty-state">${escapeHTML(tr('emptyBasket'))}</p>`;
+    return;
   }
-  $('finish').innerHTML = star+text('Well read!','Bra läst!');
-  $('finish').scrollIntoView({block:'nearest'});
+  $('content').innerHTML = `
+    <h2>${tr('wordBasket')}</h2>
+    <p class="muted-note">${escapeHTML(tr('basketHint'))}</p>
+    <div class="basket-grid">
+      ${state.basket.map((item, idx) => {
+        const linkedStory = item.storyId && stories.get(item.storyId) && !state.hidden.includes(item.storyId) ? stories.get(item.storyId) : null;
+        const langShort = item.lang.startsWith('sv') ? 'SV' : 'EN';
+        return `<div class="basket-card">
+          <div class="basket-top">
+            <span class="lang-chip">${langShort}</span>
+            <strong class="basket-word" lang="${escapeHTML(item.lang)}">${escapeHTML(item.clean)}</strong>
+          </div>
+          <div class="basket-actions">
+            <button type="button" class="primary-soft" data-say="${idx}">${icon('volume')}${tr('sayWord')}</button>
+            <button type="button" data-snail="${idx}">${icon('snail')}${tr('snailWord')}</button>
+            ${linkedStory ? `<a class="story-jump" href="#story-${encodeURIComponent(linkedStory.id)}">${icon('book')}</a>` : ''}
+            <button type="button" class="remove-btn" data-remove-word="${idx}" aria-label="${tr('removeWord')}">×</button>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>`;
 }
-function reader(id,[title,value,...paragraphs]) {
-  position = 0;
-  const moral = paragraphs.pop();
-  const tokens = p => p.split(' ').map(w=>`<button class="word">${w}</button>`).join(' ');
-  $('content').innerHTML = `<div class="reader c${id}">
-    <button id="back">${icon('back')}${likedOnly?favourites():library()}</button>
-    <div class="cover">${scene(id)}<div><span class="tag">${value}</span><h1>${title}</h1></div>${likeButton(id)}</div>
-    <div id="player">
-      <button class="primary" id="listen"></button>
-      <select id="speed" aria-label="${text('Speed','Hastighet')}">${[.65,.85,1].map((r,i)=>`<option value="${r}" ${saved.speed===r?'selected':''}>${text(['Slow','Gentle','Normal'][i],['Sakta','Lugnt','Normalt'][i])}</option>`).join('')}</select>
-      <button id="size" aria-label="${text('Large text','Stor text')}" aria-pressed="${saved.large}">Aa</button>
-    </div>
-    <small>${text('Tap any word to hear it.','Tryck på ett ord för att höra det.')}</small>
-    <section id="pages" class="${saved.large?'large':''}">${paragraphs.map(p=>`<p>${tokens(p)}</p>`).join('')}
-      <p class="moral">${tokens(moral)}</p></section>
-    <button class="primary" id="finish">${star}${text('I finished!','Jag har läst klart!')}</button>
-    <button id="return">${library()}</button></div>`;
-  words = Array.from(document.querySelectorAll('.word'));
-  words.forEach((button,i)=>button.onclick=()=>speak(i));
-  $('back').onclick = $('return').onclick = () => home(likedOnly);
-  $('listen').onclick = () => playing?stop():speak();
-  $('size').onclick = () => {
-    saved.large = $('pages').classList.toggle('large');
-    $('size').ariaPressed = String(saved.large);
-    save();
-  };
-  $('speed').onchange = e => {
-    saved.speed = Number(e.target.value);
-    save();
-    if (playing) speak();
-  };
-  controls();
+
+function renderShelf() {
+  if (activeTab === 'basket') {
+    renderBasket();
+    return;
+  }
+
+  const langKey = currentLang().key;
+  const available = visibleStories(langKey);
+  if (!available.length) {
+    $('content').innerHTML = `<p class="empty-state">${escapeHTML(tr('emptyLang'))}</p>`;
+    return;
+  }
+
+  const values = [...new Set(available.map(s => s[langKey].value))];
+  if (selectedValue && !values.includes(selectedValue)) selectedValue = '';
+
+  const daily = available[Math.floor(Date.now() / 86400000) % available.length];
+  const likedOnly = activeTab === 'liked';
+  const showHero = !likedOnly && !selectedValue;
+
+  const filtered = available.filter(s => {
+    if (likedOnly) return state.likes.includes(s.id);
+    if (selectedValue) return s[langKey].value === selectedValue;
+    return s.id !== daily.id;
+  });
+
+  const filterBar = !likedOnly && values.length > 1 ? `
+    <div class="value-filters" role="group" aria-label="${tr('exploreStories')}">
+      <button type="button" class="filter-chip ${!selectedValue ? 'selected' : ''}" data-filter="">${tr('allValues')}</button>
+      ${values.map(v => `<button type="button" class="filter-chip ${selectedValue === v ? 'selected' : ''}" data-filter="${escapeHTML(v)}">${escapeHTML(v)}</button>`).join('')}
+    </div>` : '';
+
+  $('content').innerHTML = `
+    ${showHero ? `<section class="hero c${daily.art % 7}">
+      ${illustration(daily)}
+      <div class="intro">
+        <div class="badge">${icon('sun', '#ffcc49')}${tr('storyOfDay')}</div>
+        <h1>${escapeHTML(daily[langKey].title)}</h1>
+        <a class="primary" href="#story-${encodeURIComponent(daily.id)}">${icon('book')}${tr('readStory')}</a>
+      </div>
+    </section>` : ''}
+    ${!likedOnly && !selectedValue && !filtered.length ? '' : `
+      <h2>${likedOnly ? tr('favourites') : tr('exploreStories')}</h2>
+      ${filterBar}
+      <div class="grid">${filtered.map(renderCard).join('')}</div>
+      ${filtered.length ? '' : `<p class="empty-state">${escapeHTML(tr('emptyLikes'))}</p>`}
+    `}`;
 }
-window.addEventListener('pagehide',stop);
-render();
-if ('serviceWorker' in navigator && location.protocol!=='file:') {
-  navigator.serviceWorker.register('./sw.js').catch(error=>{
-    console.error(error);
-    $('install').textContent = text('Offline setup failed. Reload to retry.','Offlinefel. Ladda om sidan.');
+
+function updatePlayerButtons() {
+  const listenBtn = $('listen');
+  const echoBtn = $('echoBtn');
+  if (!listenBtn || !echoBtn) return;
+
+  const isCont = speechState.playing && speechState.mode === 'continuous';
+  const isEcho = speechState.mode === 'echo' || speechState.mode === 'echo-wait';
+
+  listenBtn.innerHTML = isCont
+    ? `${icon('pause', 'currentColor')}${tr('pause')}`
+    : `${icon('play', 'currentColor')}${speechState.position && !isEcho ? tr('resume') : tr('readAloud')}`;
+
+  echoBtn.innerHTML = `${icon('echo')}${isEcho ? tr('stopEcho') : tr('echoMode')}`;
+  echoBtn.ariaPressed = String(isEcho);
+}
+
+onSpeechChange(updatePlayerButtons);
+
+function highlightWord(index, sentStart, sentEnd) {
+  activeWordEl?.classList.remove('active');
+  activeWordEl = words[index] || null;
+  if (!activeWordEl) return;
+  activeWordEl.classList.add('active');
+
+  if (typeof sentStart === 'number' && typeof sentEnd === 'number' && (speechState.mode === 'echo' || speechState.mode === 'echo-wait')) {
+    document.querySelectorAll('.word.echo-sentence').forEach(el => el.classList.remove('echo-sentence'));
+    for (let i = sentStart; i < sentEnd; i++) words[i]?.classList.add('echo-sentence');
+  }
+
+  const player = $('player');
+  const topBound = player ? player.offsetHeight + 8 : 60;
+  const rect = activeWordEl.getBoundingClientRect();
+  if (rect.top < topBound || rect.bottom > innerHeight - 80) {
+    activeWordEl.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+}
+
+function completeReadingReward(story) {
+  stopAllAudio(true);
+  const badgeKey = `${currentLang().bcp47}:${story.id}`;
+  markDone(badgeKey);
+  playFanfare();
+  updateHeaderStats();
+  const finishBtn = $('finish');
+  if (finishBtn) {
+    finishBtn.innerHTML = `${starFilled}${tr('wellRead')}`;
+  }
+  const masteryWrap = $('readerMastery');
+  if (masteryWrap) masteryWrap.innerHTML = renderReaderMastery(story);
+}
+
+function renderReaderMastery(story) {
+  const { items } = storyStars(story);
+  return items.map(i => `<span class="mastery-pill ${i.earned ? 'earned' : ''}">${i.earned ? starFilled : starEmpty} ${escapeHTML(i.label)}</span>`).join('');
+}
+
+function beginContinuous(story, startIndex) {
+  hideWordMagic();
+  clearHighlights();
+  startNarration({
+    words,
+    bcp47: currentLang().bcp47,
+    rate: state.speed,
+    startIndex,
+    mode: 'continuous',
+    onWord: idx => highlightWord(idx),
+    onFinish: () => completeReadingReward(story),
+    onError: showSpeechError
   });
 }
+
+function beginEcho(story) {
+  hideWordMagic();
+  clearHighlights();
+  const echoBar = $('echoBar');
+  if (echoBar) {
+    echoBar.hidden = false;
+    echoBar.innerHTML = `<span>${icon('echo')} ${escapeHTML(tr('echoListen'))}</span>`;
+  }
+  startNarration({
+    words,
+    bcp47: currentLang().bcp47,
+    rate: state.speed,
+    startIndex: 0,
+    mode: 'echo',
+    onWord: (idx, s, e) => highlightWord(idx, s, e),
+    onEchoWait: ({ repeat, next }) => {
+      activeWordEl?.classList.remove('active');
+      if (!echoBar) return;
+      echoBar.hidden = false;
+      echoBar.innerHTML = `
+        <strong>${escapeHTML(tr('echoYourTurn'))}</strong>
+        <div class="echo-actions">
+          <button type="button" id="echoRepeat">${icon('volume')}${tr('hearAgain')}</button>
+          <button type="button" class="primary" id="echoNext">${tr('nextSentence')}</button>
+        </div>`;
+      $('echoRepeat').onclick = () => {
+        echoBar.innerHTML = `<span>${icon('echo')} ${escapeHTML(tr('echoListen'))}</span>`;
+        repeat();
+      };
+      $('echoNext').onclick = () => {
+        echoBar.innerHTML = `<span>${icon('echo')} ${escapeHTML(tr('echoListen'))}</span>`;
+        next();
+      };
+    },
+    onFinish: () => completeReadingReward(story),
+    onError: showSpeechError
+  });
+}
+
+function openWordMagic(wordIndex, story) {
+  const btn = words[wordIndex];
+  if (!btn) return;
+  const raw = btn.textContent;
+  const clean = cleanToken(raw) || raw;
+  const bcp47 = currentLang().bcp47;
+
+  clearHighlights();
+  activeWordEl = btn;
+  activeWordEl.classList.add('active');
+  playPop();
+  speakWordText(clean, bcp47, state.speed, showSpeechError);
+
+  const wm = $('wordMagic');
+  function paintMagic() {
+    const savedInBasket = inBasket(clean, bcp47);
+    wm.hidden = false;
+    wm.innerHTML = `
+      <div class="wm-inner">
+        <strong class="wm-word">${escapeHTML(clean)}</strong>
+        <div class="wm-buttons">
+          <button type="button" class="primary-soft" id="wmSay">${icon('volume')}${tr('sayWord')}</button>
+          <button type="button" id="wmSnail">${icon('snail')}${tr('snailWord')}</button>
+          <button type="button" id="wmFromHere">${icon('play', 'currentColor')}${tr('readFromHere')}</button>
+          <button type="button" id="wmSave" aria-pressed="${savedInBasket}">${icon('basket')}${savedInBasket ? tr('savedWord') : tr('saveWord')}</button>
+          <button type="button" class="ghost-close" id="wmClose" aria-label="${tr('close')}">×</button>
+        </div>
+      </div>`;
+    $('wmSay').onclick = () => speakWordText(clean, bcp47, 0.88, showSpeechError);
+    $('wmSnail').onclick = () => speakWordText(clean, bcp47, 0.48, showSpeechError);
+    $('wmFromHere').onclick = () => beginContinuous(story, wordIndex);
+    $('wmSave').onclick = () => {
+      toggleBasketWord(clean, story.id, bcp47);
+      playPop();
+      renderTabs();
+      paintMagic();
+    };
+    $('wmClose').onclick = () => {
+      hideWordMagic();
+      clearHighlights();
+    };
+  }
+  paintMagic();
+}
+
+function renderReader(story) {
+  stopAllAudio(true);
+  hideWordMagic();
+  const langKey = currentLang().key;
+  const otherKey = otherLang().key;
+  const block = story[langKey];
+  const parallel = story[otherKey];
+  const showPeek = Boolean(parallel && state.peek);
+
+  const tokenize = p => p.split(/\s+/).filter(Boolean).map(w => `<button type="button" class="word">${escapeHTML(w)}</button>`).join(' ');
+  const readDone = state.done.includes(`${currentLang().bcp47}:${story.id}`);
+  const practiceDone = state.done.includes(`practice:${story.id}`);
+
+  $('content').innerHTML = `<div class="reader c${story.art % 7}">
+    <button type="button" id="back">${icon('back')}${activeTab === 'liked' ? tr('favourites') : tr('library')}</button>
+    <div class="cover">
+      ${illustration(story)}
+      <div class="cover-body">
+        <span class="tag">${escapeHTML(block.value)}</span>
+        <h1>${escapeHTML(block.title)}</h1>
+        <div id="readerMastery" class="mastery-row">${renderReaderMastery(story)}</div>
+      </div>
+      ${likeButton(story)}
+    </div>
+    <div id="player">
+      <button type="button" class="primary" id="listen"></button>
+      <button type="button" id="echoBtn"></button>
+      <select id="speed" aria-label="${tr('speed')}">
+        ${[0.65, 0.85, 1].map((r, i) => `<option value="${r}" ${state.speed === r ? 'selected' : ''}>${[tr('slow'), tr('gentle'), tr('normal')][i]}</option>`).join('')}
+      </select>
+      <button type="button" id="size" aria-label="${tr('largeText')}" aria-pressed="${state.large}">Aa</button>
+      ${parallel ? `<button type="button" id="peekBtn" aria-pressed="${showPeek}">${icon('globe')}${showPeek ? tr('hideOther') : tr('peekOther')}</button>` : ''}
+    </div>
+    <div id="echoBar" class="echo-bar" hidden></div>
+    <small class="reader-hint">${escapeHTML(tr('tapWordHint'))}</small>
+    <section id="pages" class="${state.large ? 'large' : ''}">
+      ${block.paragraphs.map((p, idx) => `
+        <div class="para-group">
+          <p>${tokenize(p)}</p>
+          ${showPeek && parallel.paragraphs[idx] ? `<p class="peek-line" lang="${otherLang().bcp47}">${escapeHTML(parallel.paragraphs[idx])}</p>` : ''}
+        </div>`).join('')}
+      <div class="moral">
+        <p>${tokenize(block.moral)}</p>
+        ${showPeek && parallel.moral ? `<p class="peek-line" lang="${otherLang().bcp47}">${escapeHTML(parallel.moral)}</p>` : ''}
+      </div>
+    </section>
+    <div id="practiceArea"></div>
+    <div class="reader-footer">
+      <button type="button" class="primary" id="finish">${starFilled}${readDone ? tr('wellRead') : tr('iFinished')}</button>
+      <button type="button" class="secondary-cta" id="playGame">${icon('sparkle', '#f59e0b')}${practiceDone ? tr('practiceDone') : tr('playPractice')}</button>
+      <button type="button" id="return">${tr('library')}</button>
+    </div>
+  </div>`;
+
+  words = Array.from(document.querySelectorAll('#pages .word'));
+  words.forEach((btn, idx) => {
+    btn.onclick = () => openWordMagic(idx, story);
+  });
+
+  $('back').onclick = $('return').onclick = () => goHome(activeTab === 'basket' ? 'all' : activeTab);
+
+  $('listen').onclick = () => {
+    if (speechState.playing && speechState.mode === 'continuous') stopAllAudio(false);
+    else beginContinuous(story);
+  };
+
+  $('echoBtn').onclick = () => {
+    if (speechState.mode === 'echo' || speechState.mode === 'echo-wait') stopAllAudio(true);
+    else beginEcho(story);
+  };
+
+  $('size').onclick = () => {
+    state.large = $('pages').classList.toggle('large');
+    $('size').ariaPressed = String(state.large);
+    saveState();
+  };
+
+  $('speed').onchange = e => {
+    state.speed = Number(e.target.value);
+    saveState();
+    if (speechState.playing && speechState.mode === 'continuous') beginContinuous(story);
+  };
+
+  const peekBtn = $('peekBtn');
+  if (peekBtn) {
+    peekBtn.onclick = () => {
+      state.peek = !state.peek;
+      saveState();
+      renderReader(story);
+    };
+  }
+
+  $('finish').onclick = () => completeReadingReward(story);
+
+  $('playGame').onclick = () => {
+    stopAllAudio(false);
+    hideWordMagic();
+    openPracticeGame(story, $('practiceArea'), () => {
+      updateHeaderStats();
+      const masteryWrap = $('readerMastery');
+      if (masteryWrap) masteryWrap.innerHTML = renderReaderMastery(story);
+      $('playGame').innerHTML = `${icon('sparkle', '#f59e0b')}${tr('practiceDone')}`;
+    });
+  };
+
+  updatePlayerButtons();
+}
+
+export function render() {
+  stopAllAudio(true);
+  hideWordMagic();
+  const id = currentStoryId();
+  const story = id && !state.hidden.includes(id) ? stories.get(id) : null;
+  const lang = currentLang();
+  const block = story?.[lang.key];
+
+  $('settings').ariaLabel = tr('settings');
+  document.documentElement.lang = lang.bcp47;
+  const tabTitle = activeTab === 'liked' ? tr('favourites') : activeTab === 'basket' ? tr('wordBasket') : tr('library');
+  document.title = `TaleTree • ${block?.title || tabTitle}`;
+  renderTabs();
+  $('language').innerHTML = `${icon('globe')}${lang.label}${icon('down')}`;
+  $('install').textContent = tr('install');
+  updateHeaderStats();
+
+  if (block) renderReader(story);
+  else {
+    if (id) history.replaceState(null, '', location.pathname + location.search);
+    renderShelf();
+  }
+}
+
+function goHome(tab = 'all') {
+  activeTab = tab;
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  render();
+  window.scrollTo(0, 0);
+}
+
+function openTreeModal() {
+  const stars = state.done.length;
+  const streak = activeStreak();
+  const stage = treeStageInfo(stars, tr);
+  showMessage(`
+    <h2>${tr('treeTitle')}</h2>
+    <p class="muted-note">${escapeHTML(tr('treeSubtitle'))}</p>
+    ${livingTreeSvg(stars)}
+    <div class="tree-stats">
+      <div class="stat-box">${starFilled} <strong>${stars}</strong> <span>${tr('starsEarned')}</span></div>
+      <div class="stat-box">${icon('flame', '#ff6b35')} <strong>${streak}</strong> <span>${tr('dayStreak')}</span></div>
+    </div>
+    <p class="stage-label"><strong>${escapeHTML(stage.stageName)}</strong> — ${escapeHTML(stage.hint)}</p>
+  `);
+}
+
+function bindEvents() {
+  $('home').onclick = () => {
+    selectedValue = '';
+    goHome('all');
+  };
+
+  $('tabs').onclick = e => {
+    const btn = e.target.closest('[data-tab]');
+    if (!btn) return;
+    goHome(btn.dataset.tab);
+  };
+
+  window.onhashchange = () => {
+    render();
+    window.scrollTo(0, 0);
+  };
+
+  $('content').onclick = e => {
+    const likeBtn = e.target.closest('[data-like]');
+    if (likeBtn) {
+      const id = likeBtn.dataset.like;
+      const story = stories.get(id);
+      if (!story) return;
+      state.likes = state.likes.includes(id) ? state.likes.filter(x => x !== id) : [...state.likes, id];
+      saveState();
+      playPop();
+      if (activeTab === 'liked' && !currentStoryId()) renderShelf();
+      else likeBtn.outerHTML = likeButton(story);
+      return;
+    }
+
+    const filterBtn = e.target.closest('[data-filter]');
+    if (filterBtn) {
+      selectedValue = filterBtn.dataset.filter;
+      renderShelf();
+      return;
+    }
+
+    const sayBtn = e.target.closest('[data-say]');
+    if (sayBtn) {
+      const item = state.basket[Number(sayBtn.dataset.say)];
+      if (item) speakWordText(item.clean, item.lang, 0.88, showSpeechError);
+      return;
+    }
+
+    const snailBtn = e.target.closest('[data-snail]');
+    if (snailBtn) {
+      const item = state.basket[Number(snailBtn.dataset.snail)];
+      if (item) speakWordText(item.clean, item.lang, 0.48, showSpeechError);
+      return;
+    }
+
+    const rmBtn = e.target.closest('[data-remove-word]');
+    if (rmBtn) {
+      removeBasketItem(Number(rmBtn.dataset.removeWord));
+      renderTabs();
+      renderBasket();
+    }
+  };
+
+  $('language').onclick = () => {
+    showMessage(`
+      <h2>${tr('language')}</h2>
+      <div class="lang-choices">
+        ${LANGUAGES.map(l => `<button type="button" value="${l.index}" lang="${l.bcp47}" class="${state.lang === l.index ? 'selected' : ''}">${l.fullLabel}</button>`).join('')}
+      </div>`);
+    $('message').onclick = e => {
+      const btn = e.target.closest('button[value]');
+      if (!btn) return;
+      state.lang = Number(btn.value);
+      saveState();
+      $('modal').close();
+      const id = currentStoryId();
+      if (id && !stories.get(id)?.[currentLang().key]) {
+        goHome('all');
+      } else {
+        render();
+      }
+    };
+  };
+
+  $('modal').onclose = () => { $('message').onclick = null; };
+  $('stars').onclick = openTreeModal;
+  $('install').onclick = () => showMessage(`<h2>TaleTree</h2><p>${escapeHTML(tr('installGuide'))}</p>`);
+
+  bindSettings({
+    currentStoryId,
+    onLibraryChange: ({ goHome: shouldGoHome }) => {
+      if (shouldGoHome) goHome('all');
+      else render();
+    }
+  });
+
+  window.addEventListener('pagehide', () => stopAllAudio(false));
+}
+
+async function boot() {
+  applyTheme(state.theme);
+  bindEvents();
+  const { storageError } = await initStore();
+  render();
+  if (storageError) {
+    showMessage(`<p>${escapeHTML(tr('storageLoadError'))}</p>`);
+  }
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('./sw.js').catch(err => {
+      console.error(err);
+      $('install').textContent = tr('offlineError');
+    });
+  }
+}
+
+boot();

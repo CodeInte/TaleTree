@@ -1,4 +1,37 @@
-function scene(id) {
+import { covers } from './store.js';
+
+export const ICONS = {
+  book: 'M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',
+  heart: 'M12 21C-6 10 5 -2 12 6C19 -2 30 10 12 21Z',
+  star: 'M12 2L15 8.5L22 9L17 14L18.4 21L12 17.5L5.6 21L7 14L2 9L9 8.5Z',
+  globe: 'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',
+  down: 'M6 9L12 15L18 9',
+  back: 'M20 12H4M11 5L4 12L11 19',
+  play: 'M6 3L21 12L6 21Z',
+  pause: 'M6 4H9V20H6ZM15 4H18V20H15Z',
+  clock: 'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M12 6V12L16 14',
+  sun: 'M18 12A6 6 0 1 1 6 12A6 6 0 1 1 18 12M12 1V3M12 21V23M1 12H3M21 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4',
+  volume: 'M11 5L6 9H2V15H6L11 19V5ZM15.5 8.5Q18 12 15.5 15.5M18.5 5.5Q22.5 12 18.5 18.5',
+  snail: 'M3 18H19A3 3 0 0 0 21 13M13 18A5 5 0 1 1 13 8A3 3 0 1 1 10 11M19 13L21 9M17 13L18 9',
+  echo: 'M4 12A8 8 0 0 1 18 7M20 12A8 8 0 0 1 6 17M15 7H18V4M9 17H6V20',
+  basket: 'M5 10L8 4M19 10L16 4M3 10H21L19 20H5L3 10ZM9 14V17M15 14V17',
+  sparkle: 'M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5Z',
+  flame: 'M12 2C14 6 19 8 19 14A7 7 0 0 1 5 14C5 10 8 8 9 5C10 7 12 7 12 2Z',
+  tree: 'M12 22V14M7 15A5 5 0 1 1 10 6A4.5 4.5 0 1 1 16 7A4.5 4.5 0 1 1 17 15Z'
+};
+
+export function icon(name, fill = 'none') {
+  return `<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="${fill}"><path d="${ICONS[name] || ICONS.star}"/></svg>`;
+}
+
+export function illustration(story) {
+  if (covers.has(story.id)) {
+    return `<img class="art" alt="" src="${covers.get(story.id)}">`;
+  }
+  return scene((story.art ?? 0) % 7);
+}
+
+export function scene(id) {
   const [sky, hill, leaf, dark, fur, light] = [
     ['#c8f1df','#99dcc0','#39ae86','#146b60','#ff982b','#fff2cf'],
     ['#ffdf88','#efb75c','#85aa49','#26785a','#914525','#ffcd92'],
@@ -53,5 +86,109 @@ function scene(id) {
     ${id===5?line('M310 55Q370 150 215 204',2)+path('M310 19L337 47L310 88L283 47','#ed5455'):move(94,103,-32,.8,butterfly)}
     ${move(201,id===0?99:id===5?136:119,id===1?-9:5,id===0?.98:1,animal)}
     ${move(200,0,0,1,foliage)+move(308,97,28,.64,butterfly)}
+  </svg>`;
+}
+
+export function treeStageInfo(stars, tr) {
+  const milestones = [
+    { at: 0, key: 'stageSeedling' },
+    { at: 3, key: 'stageSapling' },
+    { at: 7, key: 'stageBlossom' },
+    { at: 12, key: 'stageMighty' }
+  ];
+  let current = milestones[0];
+  let next = null;
+  for (const m of milestones) {
+    if (stars >= m.at) current = m;
+    else if (!next) next = m;
+  }
+  return {
+    stageName: tr(current.key),
+    hint: next ? tr('nextUnlock', { n: next.at - stars }) : tr('maxUnlock')
+  };
+}
+
+export function livingTreeSvg(stars) {
+  const blossomSpots = [
+    [170, 96], [235, 86], [202, 68], [148, 120], [262, 114],
+    [188, 118], [224, 108], [160, 82], [248, 78], [205, 95]
+  ];
+  const mangoSpots = [[156, 138], [248, 134], [198, 132], [222, 144]];
+  const trunkHeight = stars < 3 ? 65 : stars < 7 ? 95 : 115;
+  const trunkTop = 212 - trunkHeight;
+  const canopyScale = stars < 3 ? 0.52 : stars < 7 ? 0.8 : stars < 12 ? 0.96 : 1.08;
+
+  const blossoms = blossomSpots.slice(0, Math.min(stars, blossomSpots.length)).map(([x, y], i) =>
+    `<g transform="translate(${x} ${y})">
+      <circle r="7" fill="${i % 2 ? '#ffd1e8' : '#fff3b0'}"/>
+      <circle r="3" fill="#ff922b"/>
+    </g>`
+  ).join('');
+
+  const mangoCount = Math.min(Math.floor(stars / 3), mangoSpots.length);
+  const mangoes = mangoSpots.slice(0, mangoCount).map(([x, y]) =>
+    `<g transform="translate(${x} ${y})">
+      <path d="M0 -10V-3" stroke="#3b5e2b" stroke-width="2"/>
+      <ellipse cx="0" cy="4" rx="7" ry="10" fill="#ff9f1c"/>
+      <ellipse cx="-2" cy="1" rx="2.5" ry="4" fill="#ffe066" opacity=".7"/>
+    </g>`
+  ).join('');
+
+  const butterfly = stars >= 1 ? `
+    <g transform="translate(92 92) rotate(-18)">
+      <ellipse cx="-6" cy="-4" rx="6" ry="8" fill="#ff9646"/>
+      <ellipse cx="6" cy="-4" rx="6" ry="8" fill="#ff9646"/>
+      <ellipse cx="-5" cy="4" rx="4" ry="5" fill="#ffca39"/>
+      <ellipse cx="5" cy="4" rx="4" ry="5" fill="#ffca39"/>
+      <path d="M0 -6V7" stroke="#462724" stroke-width="2" stroke-linecap="round"/>
+    </g>` : '';
+
+  const birdVisitor = stars >= 4 ? `
+    <g transform="translate(278 96) scale(0.42)">
+      <ellipse cx="0" cy="0" rx="34" ry="36" fill="#438cc2"/>
+      <ellipse cx="0" cy="14" rx="23" ry="19" fill="#fff2ca"/>
+      <circle cx="-10" cy="-6" r="4" fill="#462724"/><circle cx="10" cy="-6" r="4" fill="#462724"/>
+      <path d="M-7 2L0 -3L7 2L0 9Z" fill="#ff9a22"/>
+    </g>` : '';
+
+  const rabbitVisitor = stars >= 8 ? `
+    <g transform="translate(118 198) scale(0.45)">
+      <ellipse cx="-14" cy="-42" rx="10" ry="26" fill="#fff5dd"/><ellipse cx="-14" cy="-42" rx="5" ry="18" fill="#f9bba7"/>
+      <ellipse cx="14" cy="-42" rx="10" ry="26" fill="#fff5dd"/><ellipse cx="14" cy="-42" rx="5" ry="18" fill="#f9bba7"/>
+      <ellipse cx="0" cy="0" rx="36" ry="33" fill="#fff5dd"/>
+      <circle cx="-12" cy="-3" r="4" fill="#462724"/><circle cx="12" cy="-3" r="4" fill="#462724"/>
+      <circle cx="0" cy="6" r="4" fill="#e56b6f"/>
+    </g>` : '';
+
+  const tigerVisitor = stars >= 12 ? `
+    <g transform="translate(304 198) scale(0.46)">
+      <circle cx="-24" cy="-26" r="12" fill="#ff982b"/><circle cx="24" cy="-26" r="12" fill="#ff982b"/>
+      <ellipse cx="0" cy="0" rx="38" ry="34" fill="#ff982b"/>
+      <ellipse cx="0" cy="12" rx="20" ry="13" fill="#fff2cf"/>
+      <circle cx="-13" cy="-3" r="4" fill="#462724"/><circle cx="13" cy="-3" r="4" fill="#462724"/>
+      <path d="M-5 7H5L0 13Z" fill="#462724"/>
+    </g>` : '';
+
+  return `<svg class="tree-scene" viewBox="0 0 400 240" aria-hidden="true">
+    <rect width="400" height="240" rx="20" fill="#d8f5e6"/>
+    <circle cx="332" cy="52" r="32" fill="#fff5b8"/>
+    <ellipse cx="86" cy="48" rx="36" ry="10" fill="#ffffffaa"/>
+    <path d="M0 188Q110 156 210 182T400 176V240H0Z" fill="#95d9b2"/>
+    <path d="M0 205Q140 185 260 204T400 196V240H0Z" fill="#48b382"/>
+    <path d="M186 215Q196 ${trunkTop + 35} 194 ${trunkTop}H210Q208 ${trunkTop + 35} 220 215Z" fill="#7c4a2d"/>
+    ${stars >= 3 ? `<path d="M198 ${trunkTop + 26}L166 ${trunkTop + 4}M206 ${trunkTop + 22}L242 ${trunkTop + 2}" stroke="#7c4a2d" stroke-width="8" stroke-linecap="round"/>` : ''}
+    <g transform="translate(202 ${trunkTop}) scale(${canopyScale})">
+      <ellipse cx="-44" cy="6" rx="44" ry="36" fill="#2c966f"/>
+      <ellipse cx="46" cy="6" rx="44" ry="36" fill="#2c966f"/>
+      <ellipse cx="0" cy="-26" rx="56" ry="44" fill="#39ae86"/>
+      <ellipse cx="-24" cy="-6" rx="38" ry="30" fill="#52c294"/>
+      <ellipse cx="26" cy="-8" rx="38" ry="30" fill="#43b589"/>
+    </g>
+    ${stars >= 3 ? blossoms : ''}
+    ${mangoes}
+    ${butterfly}
+    ${birdVisitor}
+    ${rabbitVisitor}
+    ${tigerVisitor}
   </svg>`;
 }
